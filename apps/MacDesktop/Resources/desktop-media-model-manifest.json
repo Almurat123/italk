@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": 1,
+  "manifestVersion": "desktop-media-1",
+  "generatedAt": "2026-12-12T08:53:49Z",
+  "artifacts": [
+    {
+      "id": "sd-z-image-turbo-q2-k",
+      "displayName": "Z-Image Turbo（Q2_K）",
+      "version": "bc9a382c608d",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 5425027812,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q2_K.gguf": "https://modelscope.cn/api/v1/models/leejet/Z-Image-Turbo-GGUF/repo?Revision=master&FilePath=z_image_turbo-Q2_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://modelscope.cn/api/v1/models/unsloth/Qwen3-4B-Instruct-2507-GGUF/repo?Revision=master&FilePath=Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://modelscope.cn/api/v1/models/Comfy-Org/Z-Image-Turbo/repo?Revision=master&FilePath=split_files%2Fvae%2Fae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q2_K.gguf": "https://hf-mirror.com/leejet/Z-Image-Turbo-GGUF/resolve/c61c0e422dc8b541b7548cf33a4ef8302b0f8085/z_image_turbo-Q2_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://hf-mirror.com/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://hf-mirror.com/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q2_K.gguf": "https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/c61c0e422dc8b541b7548cf33a4ef8302b0f8085/z_image_turbo-Q2_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/z_image_turbo-Q2_K.gguf",
+          "bytes": 2592442304,
+          "sha256": "a9cf1b0368e24c2f9d542d2951c01f6f7fc85ed8c9ed39b5b37b15375508d58a"
+        },
+        {
+          "name": "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "bytes": 2497281120,
+          "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+        },
+        {
+          "name": "vae/ae.safetensors",
+          "bytes": 335304388,
+          "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+        }
+      ],
+      "desktopCategory": "image",
+      "desktopEngine": "sd",
+      "desktopFamily": "Z-Image Turbo",
+      "desktopQuant": "Q2_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/z_image_turbo-Q2_K.gguf",
+          "--llm": "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "--vae": "vae/ae.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--steps",
+          "8"
+        ],
+        "width": 512,
+        "height": 512,
+        "frames": 0,
+        "fps": 0
+      }
+    },
+    {
+      "id": "sd-z-image-turbo-q3-k",
+      "displayName": "Z-Image Turbo（Q3_K）",
+      "version": "a8b6ff1fc425",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 5976144612,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q3_K.gguf": "https://modelscope.cn/api/v1/models/leejet/Z-Image-Turbo-GGUF/repo?Revision=master&FilePath=z_image_turbo-Q3_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://modelscope.cn/api/v1/models/unsloth/Qwen3-4B-Instruct-2507-GGUF/repo?Revision=master&FilePath=Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://modelscope.cn/api/v1/models/Comfy-Org/Z-Image-Turbo/repo?Revision=master&FilePath=split_files%2Fvae%2Fae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q3_K.gguf": "https://hf-mirror.com/leejet/Z-Image-Turbo-GGUF/resolve/c61c0e422dc8b541b7548cf33a4ef8302b0f8085/z_image_turbo-Q3_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://hf-mirror.com/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://hf-mirror.com/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q3_K.gguf": "https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/c61c0e422dc8b541b7548cf33a4ef8302b0f8085/z_image_turbo-Q3_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/z_image_turbo-Q3_K.gguf",
+          "bytes": 3143559104,
+          "sha256": "4b44bdaa7814f20d7cf144e3939bd93aa32f50660204dd0c2aea5c5376232980"
+        },
+        {
+          "name": "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "bytes": 2497281120,
+          "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+        },
+        {
+          "name": "vae/ae.safetensors",
+          "bytes": 335304388,
+          "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+        }
+      ],
+      "desktopCategory": "image",
+      "desktopEngine": "sd",
+      "desktopFamily": "Z-Image Turbo",
+      "desktopQuant": "Q3_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/z_image_turbo-Q3_K.gguf",
+          "--llm": "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "--vae": "vae/ae.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--steps",
+          "8"
+        ],
+        "width": 512,
+        "height": 512,
+        "frames": 0,
+        "fps": 0
+      }
+    },
+    {
+      "id": "sd-z-image-turbo-q4-k",
+      "displayName": "Z-Image Turbo（Q4_K）",
+      "version": "06b02bbaf7bd",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 6696835812,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q4_K.gguf": "https://modelscope.cn/api/v1/models/leejet/Z-Image-Turbo-GGUF/repo?Revision=master&FilePath=z_image_turbo-Q4_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://modelscope.cn/api/v1/models/unsloth/Qwen3-4B-Instruct-2507-GGUF/repo?Revision=master&FilePath=Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://modelscope.cn/api/v1/models/Comfy-Org/Z-Image-Turbo/repo?Revision=master&FilePath=split_files%2Fvae%2Fae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q4_K.gguf": "https://hf-mirror.com/leejet/Z-Image-Turbo-GGUF/resolve/c61c0e422dc8b541b7548cf33a4ef8302b0f8085/z_image_turbo-Q4_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://hf-mirror.com/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://hf-mirror.com/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/z_image_turbo-Q4_K.gguf": "https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/c61c0e422dc8b541b7548cf33a4ef8302b0f8085/z_image_turbo-Q4_K.gguf",
+                "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+                "vae/ae.safetensors": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/z_image_turbo-Q4_K.gguf",
+          "bytes": 3864250304,
+          "sha256": "14b375ab4f226bc5378f68f37e899ef3c2242b8541e61e2bc1aff40976086fbd"
+        },
+        {
+          "name": "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "bytes": 2497281120,
+          "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+        },
+        {
+          "name": "vae/ae.safetensors",
+          "bytes": 335304388,
+          "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+        }
+      ],
+      "desktopCategory": "image",
+      "desktopEngine": "sd",
+      "desktopFamily": "Z-Image Turbo",
+      "desktopQuant": "Q4_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/z_image_turbo-Q4_K.gguf",
+          "--llm": "llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "--vae": "vae/ae.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--steps",
+          "8"
+        ],
+        "width": 512,
+        "height": 512,
+        "frames": 0,
+        "fps": 0
+      }
+    },
+    {
+      "id": "sd-qwen-image-2.1-turbo-q2-k",
+      "displayName": "Qwen-Image 2.1 Turbo（Q2_K）",
+      "version": "d98dd2ecdbef",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 8290347096,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/qwen-image-2.1-turbo-Q2_K.gguf": "https://modelscope.cn/api/v1/models/unsloth/Qwen-Image-2.1-Turbo-GGUF/repo?Revision=master&FilePath=qwen-image-2.1-turbo-Q2_K.gguf",
+                "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf": "https://modelscope.cn/api/v1/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/repo?Revision=master&FilePath=Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                "vae/qwen_image_2.1_vae_bf16.safetensors": "https://modelscope.cn/api/v1/models/Comfy-Org/Qwen-Image-2.1/repo?Revision=master&FilePath=vae%2Fqwen_image_2.1_vae_bf16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/qwen-image-2.1-turbo-Q2_K.gguf": "https://hf-mirror.com/unsloth/Qwen-Image-2.1-Turbo-GGUF/resolve/bd53e520a64472adaff780da0b2f2d7eb1605e30/qwen-image-2.1-turbo-Q2_K.gguf",
+                "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf": "https://hf-mirror.com/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                "vae/qwen_image_2.1_vae_bf16.safetensors": "https://hf-mirror.com/Comfy-Org/Qwen-Image-2.1/resolve/aacf31a6d48e707f352ecba714cee0680da3479b/vae/qwen_image_2.1_vae_bf16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/qwen-image-2.1-turbo-Q2_K.gguf": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-GGUF/resolve/bd53e520a64472adaff780da0b2f2d7eb1605e30/qwen-image-2.1-turbo-Q2_K.gguf",
+                "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                "vae/qwen_image_2.1_vae_bf16.safetensors": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/aacf31a6d48e707f352ecba714cee0680da3479b/vae/qwen_image_2.1_vae_bf16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/qwen-image-2.1-turbo-Q2_K.gguf",
+          "bytes": 2466137920,
+          "sha256": "19c0c8aba44d7dbd760e0d916e3eae8dcc285244cbeca98c34aa0e59c32fb709"
+        },
+        {
+          "name": "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+          "bytes": 5148699488,
+          "sha256": "e3d1a6e87c5cb31e054f2c3bc0dd82ffde052f613de5eef3665b7bd33c9b703e"
+        },
+        {
+          "name": "vae/qwen_image_2.1_vae_bf16.safetensors",
+          "bytes": 675509688,
+          "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+        }
+      ],
+      "desktopCategory": "image",
+      "desktopEngine": "sd",
+      "desktopFamily": "Qwen-Image 2.1 Turbo",
+      "desktopQuant": "Q2_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/qwen-image-2.1-turbo-Q2_K.gguf",
+          "--llm": "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+          "--vae": "vae/qwen_image_2.1_vae_bf16.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--steps",
+          "8",
+          "--sampling-method",
+          "euler",
+          "--sigmas",
+          "1.0,0.978453,0.95418,0.926626,0.89508,0.845148,0.704534,0.414568,0.0"
+        ],
+        "width": 512,
+        "height": 512,
+        "frames": 0,
+        "fps": 0
+      }
+    },
+    {
+      "id": "sd-qwen-image-2.1-turbo-q4-k-m",
+      "displayName": "Qwen-Image 2.1 Turbo（Q4_K_M）",
+      "version": "397336b6ad42",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 10023774296,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/qwen-image-2.1-turbo-Q4_K_M.gguf": "https://modelscope.cn/api/v1/models/unsloth/Qwen-Image-2.1-Turbo-GGUF/repo?Revision=master&FilePath=qwen-image-2.1-turbo-Q4_K_M.gguf",
+                "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf": "https://modelscope.cn/api/v1/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/repo?Revision=master&FilePath=Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                "vae/qwen_image_2.1_vae_bf16.safetensors": "https://modelscope.cn/api/v1/models/Comfy-Org/Qwen-Image-2.1/repo?Revision=master&FilePath=vae%2Fqwen_image_2.1_vae_bf16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/qwen-image-2.1-turbo-Q4_K_M.gguf": "https://hf-mirror.com/unsloth/Qwen-Image-2.1-Turbo-GGUF/resolve/bd53e520a64472adaff780da0b2f2d7eb1605e30/qwen-image-2.1-turbo-Q4_K_M.gguf",
+                "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf": "https://hf-mirror.com/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                "vae/qwen_image_2.1_vae_bf16.safetensors": "https://hf-mirror.com/Comfy-Org/Qwen-Image-2.1/resolve/aacf31a6d48e707f352ecba714cee0680da3479b/vae/qwen_image_2.1_vae_bf16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/qwen-image-2.1-turbo-Q4_K_M.gguf": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-GGUF/resolve/bd53e520a64472adaff780da0b2f2d7eb1605e30/qwen-image-2.1-turbo-Q4_K_M.gguf",
+                "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                "vae/qwen_image_2.1_vae_bf16.safetensors": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/aacf31a6d48e707f352ecba714cee0680da3479b/vae/qwen_image_2.1_vae_bf16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/qwen-image-2.1-turbo-Q4_K_M.gguf",
+          "bytes": 4199565120,
+          "sha256": "8940e8b522af886e0c0f5afddf720e82dd223cb9a43580b5f61c4d740452ac20"
+        },
+        {
+          "name": "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+          "bytes": 5148699488,
+          "sha256": "e3d1a6e87c5cb31e054f2c3bc0dd82ffde052f613de5eef3665b7bd33c9b703e"
+        },
+        {
+          "name": "vae/qwen_image_2.1_vae_bf16.safetensors",
+          "bytes": 675509688,
+          "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+        }
+      ],
+      "desktopCategory": "image",
+      "desktopEngine": "sd",
+      "desktopFamily": "Qwen-Image 2.1 Turbo",
+      "desktopQuant": "Q4_K_M",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/qwen-image-2.1-turbo-Q4_K_M.gguf",
+          "--llm": "llm/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+          "--vae": "vae/qwen_image_2.1_vae_bf16.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--steps",
+          "8",
+          "--sampling-method",
+          "euler",
+          "--sigmas",
+          "1.0,0.978453,0.95418,0.926626,0.89508,0.845148,0.704534,0.414568,0.0"
+        ],
+        "width": 512,
+        "height": 512,
+        "frames": 0,
+        "fps": 0
+      }
+    },
+    {
+      "id": "sd-wan2.2-ti2v-5b-q2-k",
+      "displayName": "Wan2.2 TI2V 5B（Q2_K）",
+      "version": "0787c66116b3",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 6918408512,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/Wan2.2-TI2V-5B-Q2_K.gguf": "https://modelscope.cn/api/v1/models/QuantStack/Wan2.2-TI2V-5B-GGUF/repo?Revision=master&FilePath=Wan2.2-TI2V-5B-Q2_K.gguf",
+                "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf": "https://modelscope.cn/api/v1/models/city96/umt5-xxl-encoder-gguf/repo?Revision=master&FilePath=umt5-xxl-encoder-Q4_K_M.gguf",
+                "vae/Wan2.2_VAE.safetensors": "https://modelscope.cn/api/v1/models/QuantStack/Wan2.2-TI2V-5B-GGUF/repo?Revision=master&FilePath=VAE%2FWan2.2_VAE.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/Wan2.2-TI2V-5B-Q2_K.gguf": "https://hf-mirror.com/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q2_K.gguf",
+                "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf": "https://hf-mirror.com/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q4_K_M.gguf",
+                "vae/Wan2.2_VAE.safetensors": "https://hf-mirror.com/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/VAE/Wan2.2_VAE.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/Wan2.2-TI2V-5B-Q2_K.gguf": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q2_K.gguf",
+                "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q4_K_M.gguf",
+                "vae/Wan2.2_VAE.safetensors": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/VAE/Wan2.2_VAE.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/Wan2.2-TI2V-5B-Q2_K.gguf",
+          "bytes": 1853862240,
+          "sha256": "bebb995b18adf2357366e2a62ecc8a020f759418c0d62987df88bb58aed135e2"
+        },
+        {
+          "name": "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf",
+          "bytes": 3655145312,
+          "sha256": "17cf97a5bbbc60a646d6105b832b6f657ce904a8a1ad970e4b59df0c67584a40"
+        },
+        {
+          "name": "vae/Wan2.2_VAE.safetensors",
+          "bytes": 1409400960,
+          "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156"
+        }
+      ],
+      "desktopCategory": "video",
+      "desktopEngine": "sd",
+      "desktopFamily": "Wan2.2 TI2V 5B",
+      "desktopQuant": "Q2_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/Wan2.2-TI2V-5B-Q2_K.gguf",
+          "--t5xxl": "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf",
+          "--vae": "vae/Wan2.2_VAE.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "6",
+          "--steps",
+          "20",
+          "--sampling-method",
+          "euler",
+          "--flow-shift",
+          "3"
+        ],
+        "width": 480,
+        "height": 832,
+        "frames": 33,
+        "fps": 16
+      }
+    },
+    {
+      "id": "sd-wan2.2-ti2v-5b-q4-k-m",
+      "displayName": "Wan2.2 TI2V 5B（Q4_K_M）",
+      "version": "fa7f048f1c7e",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 8497662272,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/Wan2.2-TI2V-5B-Q4_K_M.gguf": "https://modelscope.cn/api/v1/models/QuantStack/Wan2.2-TI2V-5B-GGUF/repo?Revision=master&FilePath=Wan2.2-TI2V-5B-Q4_K_M.gguf",
+                "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf": "https://modelscope.cn/api/v1/models/city96/umt5-xxl-encoder-gguf/repo?Revision=master&FilePath=umt5-xxl-encoder-Q4_K_M.gguf",
+                "vae/Wan2.2_VAE.safetensors": "https://modelscope.cn/api/v1/models/QuantStack/Wan2.2-TI2V-5B-GGUF/repo?Revision=master&FilePath=VAE%2FWan2.2_VAE.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/Wan2.2-TI2V-5B-Q4_K_M.gguf": "https://hf-mirror.com/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q4_K_M.gguf",
+                "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf": "https://hf-mirror.com/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q4_K_M.gguf",
+                "vae/Wan2.2_VAE.safetensors": "https://hf-mirror.com/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/VAE/Wan2.2_VAE.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/Wan2.2-TI2V-5B-Q4_K_M.gguf": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q4_K_M.gguf",
+                "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q4_K_M.gguf",
+                "vae/Wan2.2_VAE.safetensors": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/VAE/Wan2.2_VAE.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/Wan2.2-TI2V-5B-Q4_K_M.gguf",
+          "bytes": 3433116000,
+          "sha256": "95b19697b7f98e65b0a543640e9ca7b4dfec32e2a6e3731e8e10708be52655e2"
+        },
+        {
+          "name": "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf",
+          "bytes": 3655145312,
+          "sha256": "17cf97a5bbbc60a646d6105b832b6f657ce904a8a1ad970e4b59df0c67584a40"
+        },
+        {
+          "name": "vae/Wan2.2_VAE.safetensors",
+          "bytes": 1409400960,
+          "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156"
+        }
+      ],
+      "desktopCategory": "video",
+      "desktopEngine": "sd",
+      "desktopFamily": "Wan2.2 TI2V 5B",
+      "desktopQuant": "Q4_K_M",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/Wan2.2-TI2V-5B-Q4_K_M.gguf",
+          "--t5xxl": "t5xxl/umt5-xxl-encoder-Q4_K_M.gguf",
+          "--vae": "vae/Wan2.2_VAE.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "6",
+          "--steps",
+          "20",
+          "--sampling-method",
+          "euler",
+          "--flow-shift",
+          "3"
+        ],
+        "width": 480,
+        "height": 832,
+        "frames": 33,
+        "fps": 16
+      }
+    },
+    {
+      "id": "sd-minimax-h3-q2-k",
+      "displayName": "MiniMax H3（Q2_K）",
+      "version": "e48cc11d7748",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 17658124112,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_fl2va_pruned-Q2_K.gguf": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-GGUF/repo?Revision=master&FilePath=minimax_h3_fl2va_pruned-Q2_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://modelscope.cn/api/v1/models/PrunaAI/P-H3-Image-Comfy/repo?Revision=master&FilePath=text_encoders%2Fp-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_video_vae_fp16.safetensors": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-GGUF/repo?Revision=master&FilePath=vae%2Fminimax_h3_video_vae_fp16.safetensors",
+                "audio-vae/minimax_h3_audio_vae_fp32.safetensors": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-GGUF/repo?Revision=master&FilePath=vae%2Fminimax_h3_audio_vae_fp32.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_fl2va_pruned-Q2_K.gguf": "https://hf-mirror.com/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/minimax_h3_fl2va_pruned-Q2_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://hf-mirror.com/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_video_vae_fp16.safetensors": "https://hf-mirror.com/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_video_vae_fp16.safetensors",
+                "audio-vae/minimax_h3_audio_vae_fp32.safetensors": "https://hf-mirror.com/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_audio_vae_fp32.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_fl2va_pruned-Q2_K.gguf": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/minimax_h3_fl2va_pruned-Q2_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://huggingface.co/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_video_vae_fp16.safetensors": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_video_vae_fp16.safetensors",
+                "audio-vae/minimax_h3_audio_vae_fp32.safetensors": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_audio_vae_fp32.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/minimax_h3_fl2va_pruned-Q2_K.gguf",
+          "bytes": 6724190304,
+          "sha256": "696866a3c98ea0bb7e96b8a273aafb7c588ca8e6fb669303956eb270cedb68aa"
+        },
+        {
+          "name": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "bytes": 5120870504,
+          "sha256": "fb42c9ff0597e61729475d0b48b69b591ffe06d0b442a79dde22b14fadbe1c0f"
+        },
+        {
+          "name": "vae/minimax_h3_video_vae_fp16.safetensors",
+          "bytes": 5207808496,
+          "sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522"
+        },
+        {
+          "name": "audio-vae/minimax_h3_audio_vae_fp32.safetensors",
+          "bytes": 605254808,
+          "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48"
+        }
+      ],
+      "desktopCategory": "video",
+      "desktopEngine": "sd",
+      "desktopFamily": "MiniMax H3",
+      "desktopQuant": "Q2_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/minimax_h3_fl2va_pruned-Q2_K.gguf",
+          "--llm": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "--vae": "vae/minimax_h3_video_vae_fp16.safetensors",
+          "--audio-vae": "audio-vae/minimax_h3_audio_vae_fp32.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--rng",
+          "cpu"
+        ],
+        "width": 864,
+        "height": 480,
+        "frames": 56,
+        "fps": 24
+      }
+    },
+    {
+      "id": "sd-minimax-h3-q3-k",
+      "displayName": "MiniMax H3（Q3_K）",
+      "version": "c7a1b8264782",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 19693262672,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_fl2va_pruned-Q3_K.gguf": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-GGUF/repo?Revision=master&FilePath=minimax_h3_fl2va_pruned-Q3_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://modelscope.cn/api/v1/models/PrunaAI/P-H3-Image-Comfy/repo?Revision=master&FilePath=text_encoders%2Fp-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_video_vae_fp16.safetensors": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-GGUF/repo?Revision=master&FilePath=vae%2Fminimax_h3_video_vae_fp16.safetensors",
+                "audio-vae/minimax_h3_audio_vae_fp32.safetensors": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-GGUF/repo?Revision=master&FilePath=vae%2Fminimax_h3_audio_vae_fp32.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_fl2va_pruned-Q3_K.gguf": "https://hf-mirror.com/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/minimax_h3_fl2va_pruned-Q3_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://hf-mirror.com/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_video_vae_fp16.safetensors": "https://hf-mirror.com/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_video_vae_fp16.safetensors",
+                "audio-vae/minimax_h3_audio_vae_fp32.safetensors": "https://hf-mirror.com/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_audio_vae_fp32.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_fl2va_pruned-Q3_K.gguf": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/minimax_h3_fl2va_pruned-Q3_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://huggingface.co/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_video_vae_fp16.safetensors": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_video_vae_fp16.safetensors",
+                "audio-vae/minimax_h3_audio_vae_fp32.safetensors": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/vae/minimax_h3_audio_vae_fp32.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/minimax_h3_fl2va_pruned-Q3_K.gguf",
+          "bytes": 8759328864,
+          "sha256": "2c3cadbcc87ce2ed550b9be1e3b099198ba31a33a83f051411254c5149f6f59f"
+        },
+        {
+          "name": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "bytes": 5120870504,
+          "sha256": "fb42c9ff0597e61729475d0b48b69b591ffe06d0b442a79dde22b14fadbe1c0f"
+        },
+        {
+          "name": "vae/minimax_h3_video_vae_fp16.safetensors",
+          "bytes": 5207808496,
+          "sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522"
+        },
+        {
+          "name": "audio-vae/minimax_h3_audio_vae_fp32.safetensors",
+          "bytes": 605254808,
+          "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48"
+        }
+      ],
+      "desktopCategory": "video",
+      "desktopEngine": "sd",
+      "desktopFamily": "MiniMax H3",
+      "desktopQuant": "Q3_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/minimax_h3_fl2va_pruned-Q3_K.gguf",
+          "--llm": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "--vae": "vae/minimax_h3_video_vae_fp16.safetensors",
+          "--audio-vae": "audio-vae/minimax_h3_audio_vae_fp32.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--rng",
+          "cpu"
+        ],
+        "width": 864,
+        "height": 480,
+        "frames": 56,
+        "fps": 24
+      }
+    },
+    {
+      "id": "sd-minimax-h3-image-q2-k",
+      "displayName": "MiniMax H3 Image（Q2_K）",
+      "version": "a1f19d02e135",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 14038254888,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_image_pruned-Q2_K.gguf": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-Image-GGUF/repo?Revision=master&FilePath=minimax_h3_image_pruned-Q2_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://modelscope.cn/api/v1/models/PrunaAI/P-H3-Image-Comfy/repo?Revision=master&FilePath=text_encoders%2Fp-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_image_vae_fp16.safetensors": "https://modelscope.cn/api/v1/models/Comfy-Org/MiniMax-H3-Image/repo?Revision=master&FilePath=vae%2Fminimax_h3_image_vae_fp16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_image_pruned-Q2_K.gguf": "https://hf-mirror.com/unsloth/MiniMax-H3-Image-GGUF/resolve/0d25c7349e007529691bbc0f4426b579fce7de01/minimax_h3_image_pruned-Q2_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://hf-mirror.com/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_image_vae_fp16.safetensors": "https://hf-mirror.com/Comfy-Org/MiniMax-H3-Image/resolve/bacff39403ac8e4a4cb6e34d5a130455b3da3bf2/vae/minimax_h3_image_vae_fp16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_image_pruned-Q2_K.gguf": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF/resolve/0d25c7349e007529691bbc0f4426b579fce7de01/minimax_h3_image_pruned-Q2_K.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://huggingface.co/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_image_vae_fp16.safetensors": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/bacff39403ac8e4a4cb6e34d5a130455b3da3bf2/vae/minimax_h3_image_vae_fp16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/minimax_h3_image_pruned-Q2_K.gguf",
+          "bytes": 7748879072,
+          "sha256": "065a0b10a42736584c0c235c50bdb007380fbbb2de9e6a8cf6d5132872d42c4b"
+        },
+        {
+          "name": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "bytes": 5120870504,
+          "sha256": "fb42c9ff0597e61729475d0b48b69b591ffe06d0b442a79dde22b14fadbe1c0f"
+        },
+        {
+          "name": "vae/minimax_h3_image_vae_fp16.safetensors",
+          "bytes": 1168505312,
+          "sha256": "d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af"
+        }
+      ],
+      "desktopCategory": "image",
+      "desktopEngine": "sd",
+      "desktopFamily": "MiniMax H3 Image",
+      "desktopQuant": "Q2_K",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/minimax_h3_image_pruned-Q2_K.gguf",
+          "--llm": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "--vae": "vae/minimax_h3_image_vae_fp16.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--steps",
+          "6",
+          "--sampling-method",
+          "euler",
+          "--sigmas",
+          "minimax-h3-image"
+        ],
+        "width": 512,
+        "height": 512,
+        "frames": 0,
+        "fps": 0
+      }
+    },
+    {
+      "id": "sd-minimax-h3-image-q4-k-s",
+      "displayName": "MiniMax H3 Image（Q4_K_S）",
+      "version": "bd6f04e7faa7",
+      "role": "languageModel",
+      "license": "See each upstream component model license",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 17832463656,
+      "kvBytesPerToken": 0,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Media generator; unbenchmarked",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭 ModelScope",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_image_pruned-Q4_K_S.gguf": "https://modelscope.cn/api/v1/models/unsloth/MiniMax-H3-Image-GGUF/repo?Revision=master&FilePath=minimax_h3_image_pruned-Q4_K_S.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://modelscope.cn/api/v1/models/PrunaAI/P-H3-Image-Comfy/repo?Revision=master&FilePath=text_encoders%2Fp-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_image_vae_fp16.safetensors": "https://modelscope.cn/api/v1/models/Comfy-Org/MiniMax-H3-Image/repo?Revision=master&FilePath=vae%2Fminimax_h3_image_vae_fp16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "HF 镜像",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_image_pruned-Q4_K_S.gguf": "https://hf-mirror.com/unsloth/MiniMax-H3-Image-GGUF/resolve/0d25c7349e007529691bbc0f4426b579fce7de01/minimax_h3_image_pruned-Q4_K_S.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://hf-mirror.com/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_image_vae_fp16.safetensors": "https://hf-mirror.com/Comfy-Org/MiniMax-H3-Image/resolve/bacff39403ac8e4a4cb6e34d5a130455b3da3bf2/vae/minimax_h3_image_vae_fp16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "Hugging Face",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "mapped": {
+              "urls": {
+                "diffusion-model/minimax_h3_image_pruned-Q4_K_S.gguf": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF/resolve/0d25c7349e007529691bbc0f4426b579fce7de01/minimax_h3_image_pruned-Q4_K_S.gguf",
+                "llm/p-h3-image_text_encoder_int8_convrot.safetensors": "https://huggingface.co/PrunaAI/P-H3-Image-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-h3-image_text_encoder_int8_convrot.safetensors",
+                "vae/minimax_h3_image_vae_fp16.safetensors": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/bacff39403ac8e4a4cb6e34d5a130455b3da3bf2/vae/minimax_h3_image_vae_fp16.safetensors"
+              }
+            }
+          },
+          "verifiedNote": "Pinned per-file SHA-256. ModelScope mirror bytes and mainland full transfers not verified."
+        }
+      ],
+      "files": [
+        {
+          "name": "diffusion-model/minimax_h3_image_pruned-Q4_K_S.gguf",
+          "bytes": 11543087840,
+          "sha256": "b00b12b07d9521dcb223596b4127ff01b57f29df8449fae334a0b6b7d12b0c83"
+        },
+        {
+          "name": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "bytes": 5120870504,
+          "sha256": "fb42c9ff0597e61729475d0b48b69b591ffe06d0b442a79dde22b14fadbe1c0f"
+        },
+        {
+          "name": "vae/minimax_h3_image_vae_fp16.safetensors",
+          "bytes": 1168505312,
+          "sha256": "d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af"
+        }
+      ],
+      "desktopCategory": "image",
+      "desktopEngine": "sd",
+      "desktopFamily": "MiniMax H3 Image",
+      "desktopQuant": "Q4_K_S",
+      "desktopRecipe": {
+        "components": {
+          "--diffusion-model": "diffusion-model/minimax_h3_image_pruned-Q4_K_S.gguf",
+          "--llm": "llm/p-h3-image_text_encoder_int8_convrot.safetensors",
+          "--vae": "vae/minimax_h3_image_vae_fp16.safetensors"
+        },
+        "arguments": [
+          "--cfg-scale",
+          "1",
+          "--steps",
+          "6",
+          "--sampling-method",
+          "euler",
+          "--sigmas",
+          "minimax-h3-image"
+        ],
+        "width": 512,
+        "height": 512,
+        "frames": 0,
+        "fps": 0
+      }
+    }
+  ]
+}

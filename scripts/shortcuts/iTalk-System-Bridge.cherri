@@ -1,0 +1,49 @@
+#include 'actions/text'
+#include 'actions/calendar'
+
+#define name "iTalk System Bridge v2"
+// v2: one native Clock bridge. No default alarm time and no silent fallback.
+if !ShortcutInput {
+    mustOutput("error: missing request", "请在 iTalk 中调用系统快捷指令。")
+}
+@request = getDictionary(ShortcutInput)
+const actionName = "{@request['action']}"
+if actionName == "ping" {
+    output("italk-system-bridge-v2")
+}
+if actionName == "timer.start" {
+    const secondsText = "{@request['seconds']}"
+    const validSeconds = matchText('^[1-9][0-9]{0,4}$', secondsText)
+    if !validSeconds {
+        output("error: invalid duration")
+    }
+    const seconds = number(secondsText)
+    if seconds > 86400 {
+        output("error: duration exceeds 24 hours")
+    }
+    startTimer(qty(seconds, "sec"))
+    output("italk-timer-started-v2:{secondsText}")
+}
+if actionName == "alarm.list" {
+    const alarms = getAlarms()
+    const alarmText = getText(alarms)
+    output(alarmText)
+}
+if actionName == "alarm.create" {
+    const label = "{@request['label']}"
+    const time = "{@request['time']}"
+    const valid = matchText('^(?:[01][0-9]|2[0-3]):[0-5][0-9]$', time)
+    if !valid {
+        output("error: expected HH:mm")
+    }
+    if !label {
+        output("error: missing label")
+    }
+    confirm("将在当前设备的苹果时钟中创建一次性闹钟：{time}，{label}。请核对时间。", "iTalk System Bridge")
+    const created = createAlarm(label, time, true)
+    const alarmsAfter = getAlarms()
+    const createdText = getText(created)
+    const listText = getText(alarmsAfter)
+    mustOutput("created action output: {createdText}\nClock readback: {listText}", "已执行创建，请在苹果时钟核对：{time} · {label}\n{listText}")
+}
+output("error: unsupported action")

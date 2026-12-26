@@ -1,0 +1,12 @@
+{
+  "data": [
+    {
+      "filename": "system-bridge-v3-manifest.json",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

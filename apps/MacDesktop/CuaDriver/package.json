@@ -1,0 +1,8 @@
+{
+  "name": "italk-cua-qa",
+  "private": true,
+  "dependencies": {
+    "@trycua/cua-driver": "0.76.2",
+    "@trycua/cua-driver-darwin-arm64": "0.76.2"
+  }
+}

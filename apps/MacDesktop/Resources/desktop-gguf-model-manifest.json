@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "manifestVersion": "desktop-gguf-1",
+  "generatedAt": "2026-12-12T09:06:47Z",
+  "artifacts": [
+    {
+      "id": "gguf-qwen4-35b-a3b-q2-k",
+      "displayName": "Qwen4 35B-A3B（Q2_K）",
+      "version": "a13293c9b6e0",
+      "role": "languageModel",
+      "license": "See upstream model card",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 31051141312,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Unbenchmarked GGUF chat candidate",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "ModelScope path; verify every file against pinned upstream hash."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+              "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+              "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        }
+      ],
+      "files": [
+        {
+          "name": "Qwen4-35B-A3B-Q2_K-00001-of-00003.gguf",
+          "bytes": 10948256,
+          "sha256": "6461af7b5ba3b888925e85cfbd15834705e30e69234c528963170b1ee051efd1"
+        },
+        {
+          "name": "Qwen4-35B-A3B-Q2_K-00002-of-00003.gguf",
+          "bytes": 23459811904,
+          "sha256": "71b83f6501e5356adffa7ae5c4dbb485018e2c47b9c1784b44d903cc31af174f"
+        },
+        {
+          "name": "Qwen4-35B-A3B-Q2_K-00003-of-00003.gguf",
+          "bytes": 4393913760,
+          "sha256": "92caba995e51efe9f9ccca4752f14d4cf753d893e7ed57d5d171483f66a86f8f"
+        }
+      ],
+      "desktopCategory": "chat",
+      "desktopEngine": "gguf",
+      "desktopFamily": "Qwen4 35B-A3B",
+      "desktopQuant": "Q2_K"
+    },
+    {
+      "id": "gguf-qwen4-35b-a3b-q4-k-m",
+      "displayName": "Qwen4 35B-A3B（Q4_K_M）",
+      "version": "a13293c9b6e0",
+      "role": "languageModel",
+      "license": "See upstream model card",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 36587622345,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Unbenchmarked GGUF chat candidate",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "ModelScope path; verify every file against pinned upstream hash."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+              "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+              "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        }
+      ],
+      "files": [
+        {
+          "name": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+          "bytes": 10948032,
+          "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+        },
+        {
+          "name": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+          "bytes": 27989660224,
+          "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+        },
+        {
+          "name": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+          "bytes": 4897230240,
+          "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+        }
+      ],
+      "desktopCategory": "chat",
+      "desktopEngine": "gguf",
+      "desktopFamily": "Qwen4 35B-A3B",
+      "desktopQuant": "Q4_K_M"
+    },
+    {
+      "id": "gguf-nanbeige4.3-3b-q4-k-m",
+      "displayName": "Nanbeige4.3 3B（Q4_K_M）",
+      "version": "fe50591c889c",
+      "role": "languageModel",
+      "license": "See upstream model card",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 3473042896,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Unbenchmarked GGUF chat candidate",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "ModelScope path; verify every file against pinned upstream hash."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        }
+      ],
+      "files": [
+        {
+          "name": "Nanbeige4.3-3B-Q4_K_M.gguf",
+          "bytes": 2793675360,
+          "sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8"
+        }
+      ],
+      "desktopCategory": "chat",
+      "desktopEngine": "gguf",
+      "desktopFamily": "Nanbeige4.3 3B",
+      "desktopQuant": "Q4_K_M"
+    },
+    {
+      "id": "gguf-nanbeige4.3-3b-q6-k",
+      "displayName": "Nanbeige4.3 3B（Q6_K）",
+      "version": "fe50591c889c",
+      "role": "languageModel",
+      "license": "See upstream model card",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 4495115728,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Unbenchmarked GGUF chat candidate",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "ModelScope path; verify every file against pinned upstream hash."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        }
+      ],
+      "files": [
+        {
+          "name": "Nanbeige4.3-3B-Q6_K.gguf",
+          "bytes": 3722832480,
+          "sha256": "5d89fb9600b8ffa82a5291f13b5f1f7f6a3ff38d1c6158668621fbbff4bfca1c"
+        }
+      ],
+      "desktopCategory": "chat",
+      "desktopEngine": "gguf",
+      "desktopFamily": "Nanbeige4.3 3B",
+      "desktopQuant": "Q6_K"
+    },
+    {
+      "id": "gguf-nanbeige4.3-3b-q8-0",
+      "displayName": "Nanbeige4.3 3B（Q8_0）",
+      "version": "fe50591c889c",
+      "role": "languageModel",
+      "license": "See upstream model card",
+      "baseModelLicense": "See upstream model license",
+      "residentBytes": 5278265603,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Unbenchmarked GGUF chat candidate",
+      "sources": [
+        {
+          "id": "modelscope",
+          "displayName": "魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "ModelScope path; verify every file against pinned upstream hash."
+        },
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+              "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f"
+            }
+          },
+          "verifiedNote": "Pinned source metadata."
+        }
+      ],
+      "files": [
+        {
+          "name": "Nanbeige4.3-3B-Q8_0.gguf",
+          "bytes": 4434786912,
+          "sha256": "ce7e36fe9782fbe45d960d3dcca0fce46026b7cffdc7c209ddb8b10b75aad097"
+        }
+      ],
+      "desktopCategory": "chat",
+      "desktopEngine": "gguf",
+      "desktopFamily": "Nanbeige4.3 3B",
+      "desktopQuant": "Q8_0"
+    }
+  ]
+}

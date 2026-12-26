@@ -1,0 +1,798 @@
+{
+  "version": 3,
+  "operations": [
+    {
+      "name": "alarm_set",
+      "action": "alarm.create",
+      "description": "在原生时钟创建下一次 HH:mm 一次性闹钟，用户核对，返回创建结果与列表",
+      "capability": "alarms",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "time": {
+          "kind": "string",
+          "description": "HH:mm",
+          "required": true,
+          "maxLength": 5
+        },
+        "label": {
+          "kind": "string",
+          "description": "名称",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "alarm_list",
+      "action": "alarm.list",
+      "description": "读取苹果时钟真实闹钟列表",
+      "capability": "alarms",
+      "permission": "readOnly",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "stopwatch_start",
+      "action": "stopwatch.start",
+      "description": "苹果时钟秒表 start",
+      "capability": "alarms",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "stopwatch_stop",
+      "action": "stopwatch.stop",
+      "description": "苹果时钟秒表 stop",
+      "capability": "alarms",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "stopwatch_lap",
+      "action": "stopwatch.lap",
+      "description": "苹果时钟秒表 lap",
+      "capability": "alarms",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "stopwatch_reset",
+      "action": "stopwatch.reset",
+      "description": "苹果时钟秒表 reset",
+      "capability": "alarms",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "alarm_enable",
+      "action": "alarm.enable",
+      "description": "从系统列表选择并确认 enable 闹钟",
+      "capability": "alarms",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "alarm_disable",
+      "action": "alarm.disable",
+      "description": "从系统列表选择并确认 disable 闹钟",
+      "capability": "alarms",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "alarm_delete",
+      "action": "alarm.delete",
+      "description": "从系统列表选择并确认 delete 闹钟",
+      "capability": "alarms",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_calendar_create",
+      "action": "calendar.create",
+      "description": "快捷指令打开原生日程确认并返回创建对象（V3）",
+      "capability": "calendar",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "title": {
+          "kind": "string",
+          "description": "标题",
+          "required": true,
+          "maxLength": 200
+        },
+        "start": {
+          "kind": "string",
+          "description": "带时区 ISO-8601",
+          "required": true,
+          "maxLength": 40
+        },
+        "end": {
+          "kind": "string",
+          "description": "带时区 ISO-8601",
+          "required": true,
+          "maxLength": 40
+        },
+        "location": {
+          "kind": "string",
+          "description": "地点",
+          "required": false,
+          "maxLength": 200
+        },
+        "notes": {
+          "kind": "string",
+          "description": "备注",
+          "required": false,
+          "maxLength": 1000
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_calendar_upcoming",
+      "action": "calendar.upcoming",
+      "description": "读取未来最多 20 个 Apple 日历日程",
+      "capability": "calendar",
+      "permission": "readOnly",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_reminder_create",
+      "action": "reminder.create",
+      "description": "创建 Apple 提醒事项，明确日期时创建系统提醒",
+      "capability": "reminders",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "title": {
+          "kind": "string",
+          "description": "标题",
+          "required": true,
+          "maxLength": 200
+        },
+        "due": {
+          "kind": "string",
+          "description": "带时区 ISO-8601",
+          "required": false,
+          "maxLength": 40
+        },
+        "notes": {
+          "kind": "string",
+          "description": "备注",
+          "required": false,
+          "maxLength": 1000
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_calendar_find",
+      "action": "calendar.find",
+      "description": "在对应苹果 App 按标题或名称查找（最多 20 项）",
+      "capability": "calendar",
+      "permission": "readOnly",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_reminder_find",
+      "action": "reminder.find",
+      "description": "在对应苹果 App 按标题或名称查找（最多 20 项）",
+      "capability": "reminders",
+      "permission": "readOnly",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_contacts_find",
+      "action": "contacts.find",
+      "description": "在对应苹果 App 按标题或名称查找（最多 20 项）",
+      "capability": "contacts",
+      "permission": "readOnly",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_music_find",
+      "action": "music.find",
+      "description": "在对应苹果 App 按标题或名称查找（最多 20 项）",
+      "capability": "media",
+      "permission": "readOnly",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_calendar_delete",
+      "action": "calendar.delete",
+      "description": "选择实际记录并确认删除",
+      "capability": "calendar",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "名称关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_reminder_delete",
+      "action": "reminder.delete",
+      "description": "选择实际记录并确认删除",
+      "capability": "reminders",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "名称关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_reminder_complete",
+      "action": "reminder.complete",
+      "description": "选择提醒事项并改变完成状态",
+      "capability": "reminders",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "名称关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_reminder_restore",
+      "action": "reminder.restore",
+      "description": "选择提醒事项并改变完成状态",
+      "capability": "reminders",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "名称关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_contacts_create",
+      "action": "contacts.create",
+      "description": "通过 Shortcuts 打开原生联系人确认",
+      "capability": "contacts",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "givenName": {
+          "kind": "string",
+          "description": "名",
+          "required": true,
+          "maxLength": 40
+        },
+        "familyName": {
+          "kind": "string",
+          "description": "姓",
+          "required": false,
+          "maxLength": 40
+        },
+        "phone": {
+          "kind": "string",
+          "description": "电话",
+          "required": false,
+          "maxLength": 30
+        },
+        "email": {
+          "kind": "string",
+          "description": "邮箱",
+          "required": false,
+          "maxLength": 80
+        },
+        "organization": {
+          "kind": "string",
+          "description": "单位",
+          "required": false,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_music_pause",
+      "action": "music.pause",
+      "description": "苹果音乐 pause",
+      "capability": "media",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_music_resume",
+      "action": "music.resume",
+      "description": "苹果音乐 play",
+      "capability": "media",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_music_next",
+      "action": "music.next",
+      "description": "苹果音乐 next",
+      "capability": "media",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_music_previous",
+      "action": "music.previous",
+      "description": "苹果音乐 previous",
+      "capability": "media",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_music_restart",
+      "action": "music.restart",
+      "description": "苹果音乐 restart",
+      "capability": "media",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_music_now_playing",
+      "action": "music.now_playing",
+      "description": "读取当前歌曲（不推断播放或暂停状态）",
+      "capability": "media",
+      "permission": "readOnly",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_music_play",
+      "action": "music.play",
+      "description": "按歌名查找并选择原生音乐曲目",
+      "capability": "media",
+      "permission": "lowRiskAction",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "歌名关键词",
+          "required": true,
+          "maxLength": 80
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "settings_wifi_on",
+      "action": "settings.wifi.on",
+      "description": "设置系统 wifi on",
+      "capability": "network",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_wifi_off",
+      "action": "settings.wifi.off",
+      "description": "设置系统 wifi off",
+      "capability": "network",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_bluetooth_on",
+      "action": "settings.bluetooth.on",
+      "description": "设置系统 bluetooth on",
+      "capability": "bluetooth",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_bluetooth_off",
+      "action": "settings.bluetooth.off",
+      "description": "设置系统 bluetooth off",
+      "capability": "bluetooth",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_cellular_on",
+      "action": "settings.cellular.on",
+      "description": "设置系统 cellular on",
+      "capability": "network",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_cellular_off",
+      "action": "settings.cellular.off",
+      "description": "设置系统 cellular off",
+      "capability": "network",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_airplane_on",
+      "action": "settings.airplane.on",
+      "description": "设置系统 airplane on",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_airplane_off",
+      "action": "settings.airplane.off",
+      "description": "设置系统 airplane off",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_low_power_on",
+      "action": "settings.low_power.on",
+      "description": "设置系统 low_power on",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_low_power_off",
+      "action": "settings.low_power.off",
+      "description": "设置系统 low_power off",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_orientation_lock_on",
+      "action": "settings.orientation_lock.on",
+      "description": "设置系统 orientation_lock on",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_orientation_lock_off",
+      "action": "settings.orientation_lock.off",
+      "description": "设置系统 orientation_lock off",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_night_shift_on",
+      "action": "settings.night_shift.on",
+      "description": "设置系统 night_shift on",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_night_shift_off",
+      "action": "settings.night_shift.off",
+      "description": "设置系统 night_shift off",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_true_tone_on",
+      "action": "settings.true_tone.on",
+      "description": "设置系统 true_tone on",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_true_tone_off",
+      "action": "settings.true_tone.off",
+      "description": "设置系统 true_tone off",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "receipt"
+    },
+    {
+      "name": "settings_appearance_dark",
+      "action": "settings.appearance.dark",
+      "description": "设置系统深色或浅色模式",
+      "capability": "device",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "text"
+    },
+    {
+      "name": "settings_appearance_light",
+      "action": "settings.appearance.light",
+      "description": "设置系统深色或浅色模式",
+      "capability": "device",
+      "permission": "lowRiskAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "text"
+    },
+    {
+      "name": "settings_volume",
+      "action": "settings.volume",
+      "description": "设置系统媒体音量 0–1",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "level": {
+          "kind": "number",
+          "description": "媒体音量",
+          "required": true,
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "dataClass": "general",
+      "result": "text"
+    },
+    {
+      "name": "settings_focus_status",
+      "action": "settings.focus.status",
+      "description": "读取当前系统专注模式",
+      "capability": "device",
+      "permission": "readOnly",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "text"
+    },
+    {
+      "name": "bridge_calendar_rename",
+      "action": "calendar.rename",
+      "description": "选择实际记录后修改标题",
+      "capability": "calendar",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "查找关键词",
+          "required": true,
+          "maxLength": 80
+        },
+        "title": {
+          "kind": "string",
+          "description": "新标题",
+          "required": true,
+          "maxLength": 200
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_reminder_rename",
+      "action": "reminder.rename",
+      "description": "选择实际记录后修改标题",
+      "capability": "reminders",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "query": {
+          "kind": "string",
+          "description": "查找关键词",
+          "required": true,
+          "maxLength": 80
+        },
+        "title": {
+          "kind": "string",
+          "description": "新标题",
+          "required": true,
+          "maxLength": 200
+        }
+      },
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_message_compose",
+      "action": "message.compose",
+      "description": "打开短信编辑界面（单号码、用户确认发送，不代表已发送）",
+      "capability": "communication",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "recipient": {
+          "kind": "string",
+          "description": "完整手机号码",
+          "required": true,
+          "maxLength": 40
+        },
+        "body": {
+          "kind": "string",
+          "description": "短信正文",
+          "required": true,
+          "maxLength": 1000
+        }
+      },
+      "dataClass": "personal",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_mail_draft",
+      "action": "mail.draft",
+      "description": "打开单收件人邮件草稿（不自动发送）",
+      "capability": "communication",
+      "permission": "confirmBeforeAction",
+      "parameters": {
+        "recipient": {
+          "kind": "string",
+          "description": "完整邮箱",
+          "required": true,
+          "maxLength": 120
+        },
+        "subject": {
+          "kind": "string",
+          "description": "主题",
+          "required": true,
+          "maxLength": 200
+        },
+        "body": {
+          "kind": "string",
+          "description": "正文",
+          "required": true,
+          "maxLength": 4000
+        }
+      },
+      "dataClass": "personal",
+      "result": "receipt"
+    },
+    {
+      "name": "bridge_recent_photos",
+      "action": "photos.recent.photos",
+      "description": "读取最近十项照片或视频的文本表示（不返回图像文件）",
+      "capability": "photos",
+      "permission": "readOnly",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_recent_screenshots",
+      "action": "photos.recent.screenshots",
+      "description": "读取最近十项照片或视频的文本表示（不返回图像文件）",
+      "capability": "photos",
+      "permission": "readOnly",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "bridge_recent_videos",
+      "action": "photos.recent.videos",
+      "description": "读取最近十项照片或视频的文本表示（不返回图像文件）",
+      "capability": "photos",
+      "permission": "readOnly",
+      "parameters": {},
+      "dataClass": "personal",
+      "result": "text"
+    },
+    {
+      "name": "settings_dnd_on",
+      "action": "settings.dnd.on",
+      "description": "打开或关闭系统勿扰模式",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "text"
+    },
+    {
+      "name": "settings_dnd_off",
+      "action": "settings.dnd.off",
+      "description": "打开或关闭系统勿扰模式",
+      "capability": "device",
+      "permission": "confirmBeforeAction",
+      "parameters": {},
+      "dataClass": "general",
+      "result": "text"
+    }
+  ]
+}

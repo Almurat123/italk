@@ -1,0 +1,374 @@
+// !$*UTF8*$!
+{
+  "archiveVersion" = 1;
+  "classes" = {
+  };
+  "objectVersion" = 77;
+  "objects" = {
+    "1D71A6D23F9E4C97A4125F09" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "../iOS/NativeToolCards.swift";
+      "sourceTree" = "<group>";
+    };
+    "1D71A6D23F9E4C97A4125F0A" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "1D71A6D23F9E4C97A4125F09";
+    };
+    "1D71A6D23F9E4C97A4125F03" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "../iOS/RareAIComponents.swift";
+      "sourceTree" = "<group>";
+    };
+    "1D71A6D23F9E4C97A4125F04" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "1D71A6D23F9E4C97A4125F03";
+    };
+    "1D71A6D23F9E4C97A4125F05" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "../iOS/CodeHighlighter.swift";
+      "sourceTree" = "<group>";
+    };
+    "1D71A6D23F9E4C97A4125F06" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "1D71A6D23F9E4C97A4125F05";
+    };
+    "1D71A6D23F9E4C97A4125F07" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "../iOS/MathTypesetter.swift";
+      "sourceTree" = "<group>";
+    };
+    "1D71A6D23F9E4C97A4125F08" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "1D71A6D23F9E4C97A4125F07";
+    };
+    "1D71A6D23F9E4C97A4125F01" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "../iOS/GenerativeUI.swift";
+      "sourceTree" = "<group>";
+    };
+    "1D71A6D23F9E4C97A4125F02" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "1D71A6D23F9E4C97A4125F01";
+    };
+    "1D71A6D23F9E4C97A4125F0B" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "../iOS/GenerativeUISkill.swift";
+      "sourceTree" = "<group>";
+    };
+    "1D71A6D23F9E4C97A4125F0C" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "1D71A6D23F9E4C97A4125F0B";
+    };
+    "8897B33AB36980529245387D" = {
+      "isa" = "PBXFileSystemSynchronizedRootGroup";
+      "path" = "Sources";
+      "sourceTree" = "<group>";
+    };
+    "2522DF3C47C0FBE95A1DA010" = {
+      "isa" = "PBXFileReference";
+      "explicitFileType" = "wrapper.application";
+      "includeInIndex" = 0;
+      "path" = "iTalk Desktop.app";
+      "sourceTree" = "BUILT_PRODUCTS_DIR";
+    };
+    "8868705F294F7014F0E9A2FF" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "2522DF3C47C0FBE95A1DA010",
+      );
+      "name" = "Products";
+      "sourceTree" = "<group>";
+    };
+    "A6C1AF44C00142A8D13009D8" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "8897B33AB36980529245387D",
+        "1D71A6D23F9E4C97A4125F01",
+        "1D71A6D23F9E4C97A4125F0B",
+        "1D71A6D23F9E4C97A4125F09",
+        "1D71A6D23F9E4C97A4125F07",
+        "1D71A6D23F9E4C97A4125F05",
+        "1D71A6D23F9E4C97A4125F03",
+        "8868705F294F7014F0E9A2FF",
+      );
+      "sourceTree" = "<group>";
+    };
+    "515FEB28C32718F369FABE7A" = {
+      "isa" = "XCLocalSwiftPackageReference";
+      "relativePath" = "../../Packages/AgentRuntime";
+    };
+    "A8D3F62B6D6AA689A13FE545" = {
+      "isa" = "XCSwiftPackageProductDependency";
+      "package" = "515FEB28C32718F369FABE7A";
+      "productName" = "AgentRuntime";
+    };
+    "1A9D9DAD44C5C99D4363F68A" = {
+      "isa" = "PBXBuildFile";
+      "productRef" = "A8D3F62B6D6AA689A13FE545";
+    };
+    "FC11E85A28F8D9FB4C777872" = {
+      "isa" = "XCLocalSwiftPackageReference";
+      "relativePath" = "../../Packages/LocalInference";
+    };
+    "4B39D200C990DE1958015777" = {
+      "isa" = "XCSwiftPackageProductDependency";
+      "package" = "FC11E85A28F8D9FB4C777872";
+      "productName" = "MLXProvider";
+    };
+    "34B0BB5C82615B47DF76E1F2" = {
+      "isa" = "PBXBuildFile";
+      "productRef" = "4B39D200C990DE1958015777";
+    };
+    "3D3E40DEB0E3CB33E277AE9B" = {
+      "isa" = "XCLocalSwiftPackageReference";
+      "relativePath" = "../../Packages/NeuralSpeech";
+    };
+    "AC453A638C33E89EE08CA22C" = {
+      "isa" = "XCSwiftPackageProductDependency";
+      "package" = "3D3E40DEB0E3CB33E277AE9B";
+      "productName" = "NeuralSpeech";
+    };
+    "150389184C5ECB57377942F9" = {
+      "isa" = "PBXBuildFile";
+      "productRef" = "AC453A638C33E89EE08CA22C";
+    };
+    "FBAABBC1AD972D3E38C758AD" = {
+      "isa" = "XCLocalSwiftPackageReference";
+      "relativePath" = "../../Packages/AppleSkills";
+    };
+    "EDC1C6D4E632D91AD5B3A121" = {
+      "isa" = "XCSwiftPackageProductDependency";
+      "package" = "FBAABBC1AD972D3E38C758AD";
+      "productName" = "AppleSkills";
+    };
+    "8094B16EB47648383126F64D" = {
+      "isa" = "PBXBuildFile";
+      "productRef" = "EDC1C6D4E632D91AD5B3A121";
+    };
+    "885270E5E752B9E22C4C1C11" = {
+      "isa" = "XCLocalSwiftPackageReference";
+      "relativePath" = "../../Packages/AssistantCore";
+    };
+    "938EEBCFF17255B41C856040" = {
+      "isa" = "XCSwiftPackageProductDependency";
+      "package" = "885270E5E752B9E22C4C1C11";
+      "productName" = "AssistantCore";
+    };
+    "5BD350813912DA0FCFAE2379" = {
+      "isa" = "PBXBuildFile";
+      "productRef" = "938EEBCFF17255B41C856040";
+    };
+    "5722032C34D8098C538FFDC8" = {
+      "isa" = "PBXSourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+        "1D71A6D23F9E4C97A4125F02",
+        "1D71A6D23F9E4C97A4125F0C",
+        "1D71A6D23F9E4C97A4125F0A",
+        "1D71A6D23F9E4C97A4125F08",
+        "1D71A6D23F9E4C97A4125F06",
+        "1D71A6D23F9E4C97A4125F04",
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "44F16093EF11EB9D3066AD14" = {
+      "isa" = "PBXFrameworksBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+        "1A9D9DAD44C5C99D4363F68A",
+        "34B0BB5C82615B47DF76E1F2",
+        "150389184C5ECB57377942F9",
+        "8094B16EB47648383126F64D",
+        "5BD350813912DA0FCFAE2379",
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "B7624918C5FCC35392874F05" = {
+      "isa" = "PBXResourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "22651A6B7626DC5A0504378E" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "SDKROOT" = "macosx";
+        "MACOSX_DEPLOYMENT_TARGET" = "26.0";
+        "SWIFT_VERSION" = "5.0";
+        "CLANG_ENABLE_MODULES" = "YES";
+        "ARCHS" = "arm64";
+        "SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+      };
+      "name" = "Debug";
+    };
+    "F715332724CB3449458B1204" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "SDKROOT" = "macosx";
+        "MACOSX_DEPLOYMENT_TARGET" = "26.0";
+        "SWIFT_VERSION" = "5.0";
+        "CLANG_ENABLE_MODULES" = "YES";
+        "ARCHS" = "arm64";
+        "SWIFT_OPTIMIZATION_LEVEL" = "-O";
+      };
+      "name" = "Release";
+    };
+    "E10EC1B78D31CE4B6F350DFB" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = (
+        "22651A6B7626DC5A0504378E",
+        "F715332724CB3449458B1204",
+      );
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "AC758B01D8075A5217BDA14D" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "PRODUCT_NAME" = "iTalk Desktop";
+        "EXECUTABLE_NAME" = "iTalkDesktop";
+        "PRODUCT_BUNDLE_IDENTIFIER" = "com.italk.desktop";
+        "SWIFT_OBJC_BRIDGING_HEADER" = "$(SRCROOT)/CuaDriver/iTalkCuaBridge.h";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "INFOPLIST_KEY_CFBundleDisplayName" = "iTalk";
+        "INFOPLIST_KEY_NSMicrophoneUsageDescription" = "iTalk 使用麦克风进行本机语音输入。";
+        "INFOPLIST_KEY_NSScreenCaptureUsageDescription" = "iTalk 在你授权的电脑操作中捕获屏幕或窗口，以在 Mac 本地理解界面并验证操作结果。";
+        "INFOPLIST_KEY_NSLocalNetworkUsageDescription" = "iTalk 使用局域网与已配对的个人设备通信。";
+        "INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription" = "iTalk 仅在你请求时发现附近的低功耗蓝牙设备。";
+        "INFOPLIST_KEY_NSCameraUsageDescription" = "仅在你主动使用相机功能时获取画面。";
+        "INFOPLIST_KEY_NSAudioCaptureUsageDescription" = "仅在你主动开启系统音频捕获功能时捕获系统音频。";
+        "INFOPLIST_KEY_NSSpeechRecognitionUsageDescription" = "iTalk 使用本机语音识别。";
+        "INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription" = "iTalk 按你的请求管理日历。";
+        "INFOPLIST_KEY_NSRemindersFullAccessUsageDescription" = "iTalk 按你的请求管理提醒事项。";
+        "INFOPLIST_KEY_NSContactsUsageDescription" = "iTalk 按你的请求查找联系人。";
+        "INFOPLIST_KEY_NSLocationUsageDescription" = "iTalk 按你的请求查询位置。";
+        "INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "iTalk 按你的请求读取照片。";
+        "INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription" = "iTalk 按你的请求保存照片。";
+        "INFOPLIST_KEY_NSAppleEventsUsageDescription" = "iTalk 按你的请求打开系统功能。";
+        "INFOPLIST_KEY_CFBundleIconFile" = "iTalk.icns";
+        "CURRENT_PROJECT_VERSION" = "3";
+        "MARKETING_VERSION" = "0.1.0";
+        "CODE_SIGNING_ALLOWED" = "NO";
+        "ENABLE_HARDENED_RUNTIME" = "NO";
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+        "LD_RUNPATH_SEARCH_PATHS" = (
+          "$(inherited)",
+          "@executable_path/../Frameworks",
+        );
+        "SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+      };
+      "name" = "Debug";
+    };
+    "C4A71C34CC381C7ECF367E0C" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "PRODUCT_NAME" = "iTalk Desktop";
+        "EXECUTABLE_NAME" = "iTalkDesktop";
+        "PRODUCT_BUNDLE_IDENTIFIER" = "com.italk.desktop";
+        "SWIFT_OBJC_BRIDGING_HEADER" = "$(SRCROOT)/CuaDriver/iTalkCuaBridge.h";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "INFOPLIST_KEY_CFBundleDisplayName" = "iTalk";
+        "INFOPLIST_KEY_NSMicrophoneUsageDescription" = "iTalk 使用麦克风进行本机语音输入。";
+        "INFOPLIST_KEY_NSScreenCaptureUsageDescription" = "iTalk 在你授权的电脑操作中捕获屏幕或窗口，以在 Mac 本地理解界面并验证操作结果。";
+        "INFOPLIST_KEY_NSLocalNetworkUsageDescription" = "iTalk 使用局域网与已配对的个人设备通信。";
+        "INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription" = "iTalk 仅在你请求时发现附近的低功耗蓝牙设备。";
+        "INFOPLIST_KEY_NSCameraUsageDescription" = "仅在你主动使用相机功能时获取画面。";
+        "INFOPLIST_KEY_NSAudioCaptureUsageDescription" = "仅在你主动开启系统音频捕获功能时捕获系统音频。";
+        "INFOPLIST_KEY_NSSpeechRecognitionUsageDescription" = "iTalk 使用本机语音识别。";
+        "INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription" = "iTalk 按你的请求管理日历。";
+        "INFOPLIST_KEY_NSRemindersFullAccessUsageDescription" = "iTalk 按你的请求管理提醒事项。";
+        "INFOPLIST_KEY_NSContactsUsageDescription" = "iTalk 按你的请求查找联系人。";
+        "INFOPLIST_KEY_NSLocationUsageDescription" = "iTalk 按你的请求查询位置。";
+        "INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "iTalk 按你的请求读取照片。";
+        "INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription" = "iTalk 按你的请求保存照片。";
+        "INFOPLIST_KEY_NSAppleEventsUsageDescription" = "iTalk 按你的请求打开系统功能。";
+        "INFOPLIST_KEY_CFBundleIconFile" = "iTalk.icns";
+        "CURRENT_PROJECT_VERSION" = "3";
+        "MARKETING_VERSION" = "0.1.0";
+        "CODE_SIGNING_ALLOWED" = "NO";
+        "ENABLE_HARDENED_RUNTIME" = "NO";
+        "LD_RUNPATH_SEARCH_PATHS" = (
+          "$(inherited)",
+          "@executable_path/../Frameworks",
+        );
+        "SWIFT_OPTIMIZATION_LEVEL" = "-O";
+      };
+      "name" = "Release";
+    };
+    "F996BED5D44D8D24E99DB216" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = (
+        "AC758B01D8075A5217BDA14D",
+        "C4A71C34CC381C7ECF367E0C",
+      );
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "240C71482017374896B3C01B" = {
+      "isa" = "PBXNativeTarget";
+      "buildConfigurationList" = "F996BED5D44D8D24E99DB216";
+      "buildPhases" = (
+        "5722032C34D8098C538FFDC8",
+        "44F16093EF11EB9D3066AD14",
+        "B7624918C5FCC35392874F05",
+      );
+      "buildRules" = (
+      );
+      "dependencies" = (
+      );
+      "fileSystemSynchronizedGroups" = (
+        "8897B33AB36980529245387D",
+      );
+      "name" = "iTalkDesktop";
+      "packageProductDependencies" = (
+        "A8D3F62B6D6AA689A13FE545",
+        "4B39D200C990DE1958015777",
+        "AC453A638C33E89EE08CA22C",
+        "EDC1C6D4E632D91AD5B3A121",
+        "938EEBCFF17255B41C856040",
+      );
+      "productName" = "iTalk Desktop";
+      "productReference" = "2522DF3C47C0FBE95A1DA010";
+      "productType" = "com.apple.product-type.application";
+    };
+    "969564028886C2FE34EE2032" = {
+      "isa" = "PBXProject";
+      "attributes" = {
+        "BuildIndependentTargetsInParallel" = "YES";
+        "LastUpgradeCheck" = "2700";
+      };
+      "buildConfigurationList" = "E10EC1B78D31CE4B6F350DFB";
+      "compatibilityVersion" = "Xcode 16.0";
+      "developmentRegion" = "zh-Hans";
+      "hasScannedForEncodings" = 0;
+      "knownRegions" = (
+        "zh-Hans",
+        "en",
+        "Base",
+      );
+      "mainGroup" = "A6C1AF44C00142A8D13009D8";
+      "productRefGroup" = "8868705F294F7014F0E9A2FF";
+      "packageReferences" = (
+        "515FEB28C32718F369FABE7A",
+        "FC11E85A28F8D9FB4C777872",
+        "3D3E40DEB0E3CB33E277AE9B",
+        "FBAABBC1AD972D3E38C758AD",
+        "885270E5E752B9E22C4C1C11",
+      );
+      "projectDirPath" = "";
+      "projectRoot" = "";
+      "targets" = (
+        "240C71482017374896B3C01B",
+      );
+    };
+  };
+  "rootObject" = "969564028886C2FE34EE2032";
+}

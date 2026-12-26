@@ -1,0 +1,1295 @@
+{
+  "schemaVersion": 1,
+  "manifestVersion": "desktop-1",
+  "generatedAt": "2026-12-12T08:10:55Z",
+  "artifacts": [
+    {
+      "id": "deepseek-r1-distill-qwen-14b-4bit",
+      "displayName": "DeepSeek-R1-Distill-Qwen-14B（4-bit）",
+      "version": "b39611728ed6",
+      "role": "languageModel",
+      "license": "not declared in repository metadata",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 10901290580,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/DeepSeek-R1-Distill-Qwen-14B-4bit",
+              "revision": "b39611728ed604538a2a18212ce33b02f99d8de2"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/DeepSeek-R1-Distill-Qwen-14B-4bit",
+              "revision": "b39611728ed604538a2a18212ce33b02f99d8de2"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/DeepSeek-R1-Distill-Qwen-14B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "config.json",
+          "bytes": 868,
+          "sha256": "b2f2e5510d2d0454190be40ea61c3eff9ac209ad65247f625b036cc797479602"
+        },
+        {
+          "name": "model-00001-of-00002.safetensors",
+          "bytes": 5353840273,
+          "sha256": "b7376db4e170be396f25d643c0af7e53ed0ecee5828e60e4be7d8104cdddad76"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors",
+          "bytes": 2955653960,
+          "sha256": "7a7fdc1c22df06b543ce482910ec1a1a00fb2e9836dd636d3c847dd5b98e42d2"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 107336,
+          "sha256": "635d985ebf00b6a25daba71b7eba4d5ec8be7902c15104a79312fe947f44b121"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 485,
+          "sha256": "59cda48bbe8bab9d61ffb410e6e3c07b6d98bff73cee7c88ff8b51f95f21ab1c"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 11422778,
+          "sha256": "e20ddafc659ba90242154b55275402edeca0715e5dbb30f56815a4ce081f4893"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 6764,
+          "sha256": "d9125f504eea1bb56c8bb7cfa32ae9b782ab8e0fc59a5cd58d1ef7728fb61273"
+        }
+      ],
+      "modelType": "qwen2"
+    },
+    {
+      "id": "deepseek-r1-distill-qwen-7b-4bit",
+      "displayName": "DeepSeek-R1-Distill-Qwen-7B（4-bit）",
+      "version": "21848dbf533d",
+      "role": "languageModel",
+      "license": "not declared in repository metadata",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 5869786098,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/DeepSeek-R1-Distill-Qwen-7B-4bit",
+              "revision": "21848dbf533d2518a1ef895104820d5ee51317ea"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/DeepSeek-R1-Distill-Qwen-7B-4bit",
+              "revision": "21848dbf533d2518a1ef895104820d5ee51317ea"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/DeepSeek-R1-Distill-Qwen-7B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "config.json",
+          "bytes": 886,
+          "sha256": "e627c19cde8e6a9eed18a562f3b7697bf11c3cc822122b489cca5e480508b97c"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 4284346255,
+          "sha256": "75ed9ed7ad66720041dd186dd0d8ce8a2dd8f487ea3f45a4b8fcaa7bbbf1f64f"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 51711,
+          "sha256": "23cd562592dd96686d2e799eb02e4b578a4038b6045eaefe860d270cc060e24f"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 485,
+          "sha256": "59cda48bbe8bab9d61ffb410e6e3c07b6d98bff73cee7c88ff8b51f95f21ab1c"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 11422778,
+          "sha256": "e20ddafc659ba90242154b55275402edeca0715e5dbb30f56815a4ce081f4893"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 6764,
+          "sha256": "d9125f504eea1bb56c8bb7cfa32ae9b782ab8e0fc59a5cd58d1ef7728fb61273"
+        }
+      ],
+      "modelType": "qwen2"
+    },
+    {
+      "id": "glm-4-9b-0414-4bit",
+      "displayName": "GLM-4-9B-0414（4-bit）",
+      "version": "fecf35efe04b",
+      "role": "languageModel",
+      "license": "mit",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 7136286076,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/GLM-4-9B-0414-4bit",
+              "revision": "fecf35efe04b11a7e11ae434bf30693ac4c38e2c"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/GLM-4-9B-0414-4bit",
+              "revision": "fecf35efe04b11a7e11ae434bf30693ac4c38e2c"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/GLM-4-9B-0414-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "config.json",
+          "bytes": 907,
+          "sha256": "fc5a1e9ff7ab4e517a234392c19edde5716b4d1a2f7283a12d680aac7cf32609"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 5288984411,
+          "sha256": "6a11dc002a6303f1e074431c5ef7dcb2fee901d9e00eeefb434ee103da856491"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 72281,
+          "sha256": "aee003f99f16eeafca0e3ed12726d4acd1a7d0090f5529056aaf5682270971b6"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 596,
+          "sha256": "e15abf70a135c64a0bc069ff0efebe09ab5e3b0537537c27bbc11e3a49c6fb71"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 19966496,
+          "sha256": "76ebeac0d8bd7879ead7b43c16b44981f277e47225de2bd7de9ae1a6cc664a8c"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 4170,
+          "sha256": "e316474d867ad1f91165a12d90c73b27a7e0f9a1c9293831cca66c792bfe9a36"
+        }
+      ],
+      "modelType": "glm4"
+    },
+    {
+      "id": "mimo-7b-sft-4bit",
+      "displayName": "MiMo-7B-SFT（4-bit）",
+      "version": "31b3e7ca78b1",
+      "role": "languageModel",
+      "license": "mit",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 5880656282,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/MiMo-7B-SFT-4bit",
+              "revision": "31b3e7ca78b122bc0449320a681541a43104357d"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/MiMo-7B-SFT-4bit",
+              "revision": "31b3e7ca78b122bc0449320a681541a43104357d"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/MiMo-7B-SFT-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "added_tokens.json",
+          "bytes": 605,
+          "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+        },
+        {
+          "name": "config.json",
+          "bytes": 1161,
+          "sha256": "5102f9fdd72d8b9e27b1ce33d9926ed0860c7490362a8b05090fabdf908ce63e"
+        },
+        {
+          "name": "merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 4288578378,
+          "sha256": "acbb7cd852f788710282ffdec75fc3be71cc2f53078defe0a545a4e59ee3356e"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 66431,
+          "sha256": "6a007ce922eec2576003475ad1ce853c35cc720b030e0ee7c2a10f72ae515458"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 613,
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 11421896,
+          "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 7256,
+          "sha256": "2f58f4bbd7bbce15d683f525954ef3a92cd82f5e06415a9c513859bf8ab72436"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "modelType": "mimo"
+    },
+    {
+      "id": "qwen3-14b-4bit",
+      "displayName": "Qwen3-14B（4-bit）",
+      "version": "a4d9b2df59d2",
+      "role": "languageModel",
+      "license": "apache-2.0",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 10904835106,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3-14B-4bit",
+              "revision": "a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3-14B-4bit",
+              "revision": "a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3-14B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "name": "config.json",
+          "bytes": 939,
+          "sha256": "a54ec18ffe24f3c909e9556471dc156ed9b3b61b872008831c7cba9d4768b4a5"
+        },
+        {
+          "name": "merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "name": "model-00001-of-00002.safetensors",
+          "bytes": 5354381380,
+          "sha256": "5795efcfc7c96fd273e600562e8b111bfcc427415de9001d0a07e70cd99cff19"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors",
+          "bytes": 2953517134,
+          "sha256": "2814562d654fe2d541fd4682804a0ccaa400e79701872c8e9f5998cf9481fdf8"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 86266,
+          "sha256": "eb522fa2269e4a958bf625765bccde4a0677895a09eed23cdd8d1760dfc0259c"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 613,
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 9706,
+          "sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "modelType": "qwen3"
+    },
+    {
+      "id": "qwen3-32b-4bit",
+      "displayName": "Qwen3-32B（4-bit）",
+      "version": "bcaaf7f538ad",
+      "role": "languageModel",
+      "license": "apache-2.0",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 23557340027,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3-32B-4bit",
+              "revision": "bcaaf7f538adf166c1080a2befdb4f6019f66639"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3-32B-4bit",
+              "revision": "bcaaf7f538adf166c1080a2befdb4f6019f66639"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3-32B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "name": "config.json",
+          "bytes": 939,
+          "sha256": "61164e05c52435ed08ee11d4ead8833577f7d329d05797fde522f457b80c25dd"
+        },
+        {
+          "name": "merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "name": "model-00001-of-00004.safetensors",
+          "bytes": 5366619059,
+          "sha256": "c37d8ac8663e5bcfb7334889dcba56e3c6b3d7a9b8643a62c5f8b6105765aee1"
+        },
+        {
+          "name": "model-00002-of-00004.safetensors",
+          "bytes": 5346575850,
+          "sha256": "2f8fbccad32a2a2f3072ffb8d6adea2790cc0bd84927cc0c44fbaf1d97912867"
+        },
+        {
+          "name": "model-00003-of-00004.safetensors",
+          "bytes": 5359025653,
+          "sha256": "4412f7fa42e1419455698d3fe2b3c9557badd36a8a5c3a8d3d2439fc2fa6f0de"
+        },
+        {
+          "name": "model-00004-of-00004.safetensors",
+          "bytes": 2357630312,
+          "sha256": "5cdadd1a77ec47b3ea7799255efb7d15431765874963f55a33f71f43386eb619"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 137843,
+          "sha256": "dbe52fe0c696b83058e0ba1458d202105135ae33c602464bde2b406323498fd3"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 613,
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 9706,
+          "sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "modelType": "qwen3"
+    },
+    {
+      "id": "qwen3-4b-4bit",
+      "displayName": "Qwen3-4B（4-bit）",
+      "version": "4dcb3d101c2a",
+      "role": "languageModel",
+      "license": "apache-2.0",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 3348712195,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3-4B-4bit",
+              "revision": "4dcb3d101c2a062e5c1d4bb173588c54ea6c4d25"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3-4B-4bit",
+              "revision": "4dcb3d101c2a062e5c1d4bb173588c54ea6c4d25"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3-4B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "name": "config.json",
+          "bytes": 937,
+          "sha256": "b5efdcf3b0035a3638e7228dad4d85f5c4a23f156eb7cdb0b44c8366a5d34d9b"
+        },
+        {
+          "name": "merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 2263022529,
+          "sha256": "e240c0bdc0ebb0681bf0da0f98d9719fd6ebe269a3633f81542c13e81345651d"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 63924,
+          "sha256": "f7825defe5865d179c3b593173d37056be5f202dcb7153985cf74e75ecf1628b"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 613,
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 9706,
+          "sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "modelType": "qwen3"
+    },
+    {
+      "id": "qwen3-8b-4bit",
+      "displayName": "Qwen3-8B（4-bit）",
+      "version": "545dc4251c05",
+      "role": "languageModel",
+      "license": "apache-2.0",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 6279728180,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3-8B-4bit",
+              "revision": "545dc4251c05440727734bcd94334791f6ab0192"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3-8B-4bit",
+              "revision": "545dc4251c05440727734bcd94334791f6ab0192"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3-8B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "name": "config.json",
+          "bytes": 939,
+          "sha256": "e5485285fd7e289e76e9cffa112f6dc2e3426519082f7db9b69041589f81a218"
+        },
+        {
+          "name": "merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 4607835174,
+          "sha256": "f2d29621aab300336ad645567ff38c42aac755513006ef4e8a579cf7ef5256d8"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 64065,
+          "sha256": "3fb25463b4078b1fc27159daa605190029c2e965f533bf0b1b594f96cbfceb8a"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 613,
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 9706,
+          "sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "modelType": "qwen3"
+    },
+    {
+      "id": "qwen3.5-27b-4bit",
+      "displayName": "Qwen3.5-27B（4-bit）",
+      "version": "45797d2985a1",
+      "role": "languageModel",
+      "license": "apache-2.0",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 20601865193,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3.5-27B-4bit",
+              "revision": "45797d2985a12c55e6473686e9ea91b95e959553"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3.5-27B-4bit",
+              "revision": "45797d2985a12c55e6473686e9ea91b95e959553"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3.5-27B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "chat_template.jinja",
+          "bytes": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+        },
+        {
+          "name": "config.json",
+          "bytes": 4399,
+          "sha256": "49273fc4415541a0b888f295205c3073f6b3fa06fef08fb97276953feb86968f"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 244,
+          "sha256": "303aba891d66ab63908a7b3cc9163bcb835fdf8b9f6301c73216f3f1eb3992dd"
+        },
+        {
+          "name": "model-00001-of-00003.safetensors",
+          "bytes": 5343270082,
+          "sha256": "19cea4e4dba56318d52d7a32844df29c191c2c8861108f970322af55fc996e36"
+        },
+        {
+          "name": "model-00002-of-00003.safetensors",
+          "bytes": 5354186905,
+          "sha256": "ba1d802762939303e82e6808ca90e81cc2d94a958a0dafdf9ee211e8b24e0a85"
+        },
+        {
+          "name": "model-00003-of-00003.safetensors",
+          "bytes": 5357089172,
+          "sha256": "31bba7a7e18308d2c9bfd53fe53a277fc2f3a4bc8d39d0995d792986cf134be4"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 218281,
+          "sha256": "314e4183f56e960f5935e677f3b1f50e867a3802abe3494d7e6b3faca5acf2bd"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "bytes": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        {
+          "name": "processor_config.json",
+          "bytes": 1300,
+          "sha256": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 19989343,
+          "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 1139,
+          "sha256": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+        },
+        {
+          "name": "video_preprocessor_config.json",
+          "bytes": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+        }
+      ],
+      "modelType": "qwen3_5"
+    },
+    {
+      "id": "qwen3.5-4b-4bit",
+      "displayName": "Qwen3.5-4B（4-bit）",
+      "version": "0e7ffd5c629e",
+      "role": "languageModel",
+      "license": "not declared in repository metadata",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 4326411346,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3.5-4B-4bit",
+              "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3.5-4B-4bit",
+              "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3.5-4B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "chat_template.jinja",
+          "bytes": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+        },
+        {
+          "name": "config.json",
+          "bytes": 3366,
+          "sha256": "f3efc81b2ea8d96a45301037d3ccccbcccdef44a961845c87f286aaddbc6eaaa"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 3034300695,
+          "sha256": "5fb9acd0246866381cf8c5c354c6db1019f6498eec4ccb4f5edcc71ffeacb2db"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 101944,
+          "sha256": "52e534c41f7b97708329c85f762e5882bf48bd5955a422c6ae74eba321e6048a"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "bytes": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        {
+          "name": "processor_config.json",
+          "bytes": 1300,
+          "sha256": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 19989343,
+          "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 1139,
+          "sha256": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+        },
+        {
+          "name": "video_preprocessor_config.json",
+          "bytes": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+        }
+      ],
+      "modelType": "qwen3_5"
+    },
+    {
+      "id": "qwen3.5-9b-4bit",
+      "displayName": "Qwen3.5-9B（4-bit）",
+      "version": "8b2b98c00a6b",
+      "role": "languageModel",
+      "license": "apache-2.0",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 7971338833,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3.5-9B-4bit",
+              "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3.5-9B-4bit",
+              "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3.5-9B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "chat_template.jinja",
+          "bytes": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+        },
+        {
+          "name": "config.json",
+          "bytes": 3331,
+          "sha256": "a96942cb6a8a1d3f1d17514d81a1925d04362a6a3233b389d13012211baaa9f8"
+        },
+        {
+          "name": "model-00001-of-00002.safetensors",
+          "bytes": 5349771222,
+          "sha256": "a68b87558c6ef43f74c2bd63ce7e9092ceddc3101f3def0030774bae5f42aadd"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors",
+          "bytes": 600449850,
+          "sha256": "b0a770bf8469c7f3f18756a0e0283f1c1174344a83e059a4e483f6af4907352d"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 123592,
+          "sha256": "dd023913fb87cfdae27fb11dcf695117c925833796ccac3c64117d6652d8ff1e"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "bytes": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        {
+          "name": "processor_config.json",
+          "bytes": 1300,
+          "sha256": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 19989343,
+          "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 1139,
+          "sha256": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+        },
+        {
+          "name": "video_preprocessor_config.json",
+          "bytes": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+        }
+      ],
+      "modelType": "qwen3_5"
+    },
+    {
+      "id": "qwen3.6-27b-4bit",
+      "displayName": "Qwen3.6-27B（4-bit）",
+      "version": "c000ac2c2057",
+      "role": "languageModel",
+      "license": "apache-2.0",
+      "baseModelLicense": "See upstream model card",
+      "residentBytes": 20601859747,
+      "kvBytesPerToken": 131072,
+      "contextTokens": 8192,
+      "maxAutonomy": 0,
+      "autonomySource": "Desktop candidate; memory estimate, chat-only until real tool benchmarks.",
+      "sources": [
+        {
+          "id": "hf-mirror",
+          "displayName": "hf-mirror.com",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "hf-mirror.com",
+              "repo": "mlx-community/Qwen3.6-27B-4bit",
+              "revision": "c000ac2c2057d94be3fa931000c31723aac53282"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "huggingface",
+          "displayName": "huggingface.co",
+          "region": "global",
+          "trust": "candidate",
+          "layout": {
+            "huggingFace": {
+              "host": "huggingface.co",
+              "repo": "mlx-community/Qwen3.6-27B-4bit",
+              "revision": "c000ac2c2057d94be3fa931000c31723aac53282"
+            }
+          },
+          "verifiedNote": "Pinned metadata and SHA-256; full weights not yet downloaded or tested."
+        },
+        {
+          "id": "modelscope",
+          "displayName": "ModelScope 魔搭",
+          "region": "mainlandChina",
+          "trust": "candidate",
+          "layout": {
+            "modelScope": {
+              "repo": "mlx-community/Qwen3.6-27B-4bit",
+              "revision": "master"
+            }
+          },
+          "verifiedNote": "Candidate mirror; only exact pinned bytes accepted."
+        }
+      ],
+      "files": [
+        {
+          "name": "chat_template.jinja",
+          "bytes": 7764,
+          "sha256": "e84f32a23fdda27689f868aa4a1a5621f41133e51a48d7f3efcbea2839574259"
+        },
+        {
+          "name": "config.json",
+          "bytes": 4573,
+          "sha256": "ede24666ac51e6d5ab948a8a1e6c72fc6effd941ba3aabb6dd942eb517c78043"
+        },
+        {
+          "name": "configuration.json",
+          "bytes": 51,
+          "sha256": "2d4464e2ead06bc9bc718c781309ad1e7baded626d66e8dcdc8b469ba185faf0"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 202,
+          "sha256": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e"
+        },
+        {
+          "name": "model-00001-of-00003.safetensors",
+          "bytes": 5343268752,
+          "sha256": "2689680915661f040c50c35244d08b336def279e509e1ca11873f8dd1b0e7ce0"
+        },
+        {
+          "name": "model-00002-of-00003.safetensors",
+          "bytes": 5354185100,
+          "sha256": "a46183727b2c5cd16613fd8395f5e9e7cc4ad679644558cc87c9406fe334463d"
+        },
+        {
+          "name": "model-00003-of-00003.safetensors",
+          "bytes": 5357087747,
+          "sha256": "ac23bf70b1f239a040921d6f93770d74176fd435dbf44e42317053d06c68d702"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 218281,
+          "sha256": "13b840162b4cb35c66fef7df072f7dbb4717908204364f5e5d9f9655a2758fa8"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "bytes": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        {
+          "name": "processor_config.json",
+          "bytes": 1312,
+          "sha256": "51c5f33646392e0bf1ed3e96be02504da47406c21c6cb86925d8908d1a6c4da7"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 19989343,
+          "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 1139,
+          "sha256": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+        },
+        {
+          "name": "video_preprocessor_config.json",
+          "bytes": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+        }
+      ],
+      "modelType": "qwen3_5"
+    }
+  ]
+}

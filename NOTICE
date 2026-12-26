@@ -1,0 +1,14 @@
+iTalk
+
+Original iTalk source code is licensed under the Apache License, Version 2.0.
+Third-party components retain their respective licenses and copyright notices.
+
+The former MOSS-TTS-Nano runtime included Swift code adapted from
+soniqo/speech-swift (https://github.com/soniqo/speech-swift), licensed under
+Apache-2.0. That runtime has been removed from the current source.
+
+The native web search implementation adapts Aas-ee/open-webSearch 2.2.0,
+licensed under Apache-2.0. See docs/OPEN_WEBSEARCH_LICENSE.txt.
+
+The Mac desktop Cua Driver includes third-party components. Their licenses and
+notices are in apps/MacDesktop/CuaDriver/LICENSE and THIRD_PARTY_NOTICES.md.

@@ -1,0 +1,24 @@
+{
+  "name": "italk-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "iTalk companion for a Mac: pairs with the iPhone by QR code, then runs models and agents on this computer on the phone's behalf.",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "italk-agent": "./bin/italk-agent.mjs"
+  },
+  "scripts": {
+    "start": "node bin/italk-agent.mjs run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@number0/iroh": "1.2.0",
+    "https-proxy-agent": "7.0.6",
+    "playwright-core": "1.66.0",
+    "qrcode-terminal": "0.12.0",
+    "ws": "8.18.3"
+  }
+}
