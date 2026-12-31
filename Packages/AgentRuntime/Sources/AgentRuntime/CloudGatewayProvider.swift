@@ -75,6 +75,12 @@ public final class CloudGatewayProvider: ModelProvider, @unchecked Sendable {
         e.isNetwork ? .network : .failed(e.code.utf8.allSatisfy({ (97...122).contains($0) || (48...57).contains($0) || $0 == 95 }) ? e.code : "gateway_\(e.status)")
     }
 
+    // Once a task ID is known, temporary HTTP failures on its event stream
+    // must resume the same read, never submit another model generation.
+    private static func canReconnectEventRead(_ e: CloudAPIError) -> Bool {
+        e.isNetwork || [408, 425, 429, 500, 502, 503, 504].contains(e.status)
+    }
+
     public func generate(_ request: GenerationRequest) -> AsyncThrowingStream<GenerationEvent, Error> {
         let client = client, providerId = descriptor.id, outageLimit = outageLimit
         let body = Self.taskBody(request, modelId: modelId, reasoningEffort: reasoningEffort)
@@ -127,7 +133,7 @@ public final class CloudGatewayProvider: ModelProvider, @unchecked Sendable {
                                 if terminal != nil { break }
                             }
                             if terminal == nil { attempt += 1; try await backoff(attempt) }          // closed without a terminal event: reconnect
-                        } catch let e as CloudAPIError where e.isNetwork { attempt += 1; try await backoff(attempt) }
+                        } catch let e as CloudAPIError where Self.canReconnectEventRead(e) { attempt += 1; try await backoff(attempt) }
                         catch let e as CloudAPIError { throw Self.providerError(e) }
                     }
                     switch terminal!.type {
