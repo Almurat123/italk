@@ -84,3 +84,6 @@ __pycache__/
 /apps/iOS/MessagePreviewView.swift
 /apps/iOS/CompanionPlayground.swift
 /tools/cloud-e2e.sh
+
+# Internal commercial planning (not part of the public runtime)
+/server/tools/economics.mjs
