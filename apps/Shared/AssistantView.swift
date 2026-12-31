@@ -368,6 +368,7 @@ struct AssistantView: View {
     @State private var photos: [PhotosPickerItem] = []
     @State private var attachments: [ImageAttachment] = []
     @State private var showPhotoPicker = false
+    @State private var pendingAttachmentMenuAction = false
     @State private var showCamera = false
     @State private var sendCameraAfterDismiss = false
     @State private var showNativeOmni = false
@@ -1432,28 +1433,30 @@ struct AssistantView: View {
             }
             GlassEffectContainer(spacing: 8) {
                 HStack(alignment: .bottom, spacing: 8) {
+                    // Match the native reasoning-effort control: the system owns expansion and dismissal.
                     Menu {
-                        Button("相机", systemImage: "camera.fill") {
-                            dismissKeyboard()
-                            showCamera = true
+                        Button { presentAttachmentPicker(camera: true) } label: {
+                            Label("相机", systemImage: "camera.fill")
                         }
                         .disabled(!SmartCameraSheet.isAvailable || attachments.count >= 3 || preparingPhotos)
                         .accessibilityIdentifier("attachment.camera")
-                        Button("照片", systemImage: "photo.on.rectangle") {
-                            dismissKeyboard()
-                            showPhotoPicker = true
+                        Button { presentAttachmentPicker(camera: false) } label: {
+                            Label("照片", systemImage: "photo.on.rectangle")
                         }
+                        .disabled(preparingPhotos)
                         .accessibilityIdentifier("attachment.photos")
                         if compactComposer {
                             Button("显示快捷工具", systemImage: "slider.horizontal.3") { compactTurnID = nil }
                                 .accessibilityIdentifier("composer.showTools")
                         }
                     } label: {
-                        Image(systemName: "plus").font(.system(size: 20)).frame(width: 44, height: 48)
+                        Image(systemName: "plus").font(.system(size: 20)).frame(width: 44, height: 48).contentShape(Rectangle())
                     }
+                    .menuOrder(.fixed)
                     .buttonStyle(.plain).glassEffect(recordingPress ? .identity : .regular.interactive(), in: .circle).tint(.primary)
+                    .menuActionDismissBehavior(.enabled)
                     .accessibilityLabel("添加").accessibilityIdentifier("assistant.attach")
-                    .allowsHitTesting(!recordingPress).disabled(recordingPress).accessibilityHidden(recordingPress)
+                    .allowsHitTesting(!recordingPress).disabled(recordingPress || preparingPhotos || showPhotoPicker || showCamera || pendingAttachmentMenuAction).accessibilityHidden(recordingPress)
                     if dictation {
                         HoldToTalkButton(phase: model.sessionPhase, level: model.audioLevel,
                             showsControl: !recordingPress,
@@ -1882,6 +1885,25 @@ struct AssistantView: View {
         pendingDictation = destination
         model.releaseDictation()
     }
+    // Let the native menu finish closing before presenting a full-screen camera or system photo picker.
+    private func presentAttachmentPicker(camera: Bool) {
+        guard !pendingAttachmentMenuAction, !preparingPhotos, !showPhotoPicker, !showCamera else { return }
+        let conversationID = library.currentId
+        pendingAttachmentMenuAction = true
+        dismissKeyboard()
+        Task { @MainActor in
+            defer { pendingAttachmentMenuAction = false }
+            do { try await Task.sleep(for: .milliseconds(250)) } catch { return }
+            guard mode == .chat, scenePhase == .active, library.currentId == conversationID,
+                  !sidebarMotion.isOpen, !settings, !showSkills, !showRemote, !expandedDraft,
+                  !preparingPhotos, !showPhotoPicker, !showCamera else { return }
+            if camera {
+                guard SmartCameraSheet.isAvailable, attachments.count < 3 else { return }
+                showCamera = true
+            } else { showPhotoPicker = true }
+        }
+    }
+
     private func preparePhotos(_ items: [PhotosPickerItem]) {
         photoTask?.cancel(); preparingPhotos = true
         photoTask = Task {
