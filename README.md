@@ -9,7 +9,6 @@
     <a href="#installation"><img src="https://img.shields.io/badge/Build%20for%20iOS-24292F?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="Build for iOS" /></a>
   </p>
   <p><a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#installation">Installation</a> · <a href="#connect-your-own-model">Models &amp; API</a> · <a href="#pair-your-mac">Remote Agent</a> · <a href="https://github.com/Almurat123/italk/releases/latest">Releases</a></p>
-  <img src="docs/product/visuals/voice-companion.svg" alt="Original illustration of the iTalk voice companion" width="100%" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/product/images/platforms-dark.png" />
     <img src="docs/product/images/platforms-light.png" alt="Actual iTalk Desktop, native iPhone voice mode and interactive chat" width="100%" />
@@ -43,7 +42,6 @@ Voice is not a separate conversation. Speech transcription and text input share 
   </tr>
 </table>
 
-<img src="docs/product/visuals/voice-pipeline-en.svg" alt="Voice input, Agent runtime and playback pipeline" width="100%" />
 
 Speech input uses AVAudioEngine and SpeechAnalyzer. The voice session coordinator manages the audio lifecycle, interruptions and per-turn transcripts. Playback uses the speech synthesis component with the selected local or configured service. Interruptions do not automatically restart microphone capture; a transcript is not an authorization to perform actions.
 
@@ -74,7 +72,7 @@ The Mac client has its own conversation, model and voice workspace, and can act 
   </tr>
 </table>
 
-These are actual app captures: iPhone simulator demonstrations and a clean Mac public-beta workspace. Some development-preview screens differ from the public checkout. No personal conversations or credentials are included. Architecture diagrams and brand artwork are original explanatory illustrations, not screenshots.
+These are actual app captures: iPhone simulator demonstrations and a clean Mac public-beta workspace. Some development-preview screens differ from the public checkout. No personal conversations or credentials are included. Architecture diagrams are original explanatory illustrations, not screenshots.
 
 ## Architecture
 
