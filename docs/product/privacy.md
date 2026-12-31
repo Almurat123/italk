@@ -11,6 +11,6 @@
   <a href="images/permissions.jpg"><img src="images/permissions.jpg" alt="System permissions listed by capability" width="235"></a>
 </p>
 
-These settings screens were captured in the running iPhone app during simulator UI tests. In the public checkout, see [implemented data-handling behavior](../../README.md#implemented) for the image, history and gateway boundaries.
+These settings screens were captured in the running iPhone app during simulator UI tests. In the public checkout, see [implemented data-handling behavior](../../README.md#privacy-and-security) for the image, history and gateway boundaries.
 
 **[← 返回仓库首页 / Back to iTalk](../../README.md)**

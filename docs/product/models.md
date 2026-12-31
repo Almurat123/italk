@@ -11,7 +11,7 @@
   <a href="images/providers.jpg"><img src="images/providers.jpg" alt="Development-build API provider selection, signed out" width="235"></a>
 </p>
 
-The provider picker is shown as a development preview. To connect the public checkout, follow the [gateway setup](../../README.md#gateway-setup-still-required). No API key, provider subscription or model credits are bundled.
+The provider picker is shown as a development preview. To connect the public checkout, follow the [gateway setup](../../README.md#connect-your-own-model). No API key, provider subscription or model credits are bundled.
 
 [Server configuration template](../../server/.env.example)
 
