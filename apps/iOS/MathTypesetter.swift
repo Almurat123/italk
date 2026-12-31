@@ -28,6 +28,7 @@ indirect enum MathNode {
     case fenced(String, MathNode, String)
     case matrix([[MathNode]], left: String, right: String, align: [Character], spread: CGFloat)
     case accent(MathNode, MathAccent)
+    case annotated(MathNode, MathNode, above: Bool)
     case space(CGFloat)
     case styled(MathNode, MathFontStyle)
 }
@@ -35,6 +36,23 @@ indirect enum MathNode {
 enum MathKind { case ordinary, variable, binary, relation, open, close, punctuation, function, op }
 enum MathAccent { case hat, bar, vec, dot, ddot, tilde, overline, underline }
 enum MathFontStyle { case roman, bold, text, blackboard, calligraphic, italic }
+
+// Shared geometry for annotations above or below a base, in y-down coordinates.
+struct MathAnnotationMetrics {
+    let width: CGFloat, ascent: CGFloat, descent: CGFloat
+    let baseX: CGFloat, annotationX: CGFloat, annotationY: CGFloat
+
+    init(baseWidth: CGFloat, baseAscent: CGFloat, baseDescent: CGFloat,
+         annotationWidth: CGFloat, annotationAscent: CGFloat, annotationDescent: CGFloat,
+         gap: CGFloat, above: Bool) {
+        width = max(baseWidth, annotationWidth)
+        baseX = (width - baseWidth) / 2
+        annotationX = (width - annotationWidth) / 2
+        ascent = above ? baseAscent + gap + annotationDescent + annotationAscent : baseAscent
+        descent = above ? baseDescent : baseDescent + gap + annotationAscent + annotationDescent
+        annotationY = above ? -baseAscent - gap - annotationDescent : baseDescent + gap + annotationAscent
+    }
+}
 
 struct MathParseError: Error {}
 
@@ -317,6 +335,9 @@ private struct MathParser {
         case "binom", "dbinom", "tbinom", "choose":
             let a = try parseArgument(), b = try parseArgument()
             return .fenced("(", .fraction(a, b, rule: false), ")")
+        case "overset", "underset", "stackrel":
+            let annotation = try parseArgument(), base = try parseArgument()
+            return .annotated(base, annotation, above: name != "underset")
         case "sqrt":
             var index: MathNode?
             if peek == .char("[") {
@@ -518,6 +539,21 @@ struct MathLayout {
             return matrix(rows, left: l, right: r, align: align, spread: spread, s, fontStyle)
         case .accent(let inner, let accent):
             return self.accent(layout(inner, s, font: fontStyle), accent, s)
+        case .annotated(let base, let annotation, let above):
+            return annotated(base, annotation, above: above, s, fontStyle)
+        }
+    }
+
+    func annotated(_ base: MathNode, _ annotation: MathNode, above: Bool, _ s: Style, _ fs: MathFontStyle?) -> MathBox {
+        let b = layout(base, s, font: fs)
+        let a = layout(annotation, Style(level: min(2, s.level + 1)), font: fs)
+        let metrics = MathAnnotationMetrics(
+            baseWidth: b.width, baseAscent: b.ascent, baseDescent: b.descent,
+            annotationWidth: a.width, annotationAscent: a.ascent, annotationDescent: a.descent,
+            gap: 0.10 * em(s), above: above)
+        return MathBox(width: metrics.width, ascent: metrics.ascent, descent: metrics.descent, kind: b.kind) { ctx, x, y in
+            b.draw(ctx, x + metrics.baseX, y)
+            a.draw(ctx, x + metrics.annotationX, y + metrics.annotationY)
         }
     }
 
