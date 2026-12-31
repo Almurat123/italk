@@ -1,7 +1,10 @@
 iTalk
 
-Original iTalk source code is licensed under the Apache License, Version 2.0.
-Third-party components retain their respective licenses and copyright notices.
+Original iTalk material released under the current custom license is governed
+by LICENSE (iTalk Apache-style License with No Claude Exclusion, Version 1.0).
+Previously granted Apache-2.0 rights remain unchanged; the unmodified text is
+available in LICENSE-APACHE-2.0.txt. Third-party components retain their
+respective licenses and copyright notices.
 
 The former MOSS-TTS-Nano runtime included Swift code adapted from
 soniqo/speech-swift (https://github.com/soniqo/speech-swift), licensed under
