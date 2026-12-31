@@ -13,7 +13,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="docs/product/images/platforms-dark.png" />
     <img src="docs/product/images/platforms-light.png" alt="iTalk 桌面端、iPhone 语音模式与原生交互式对话的真实截图" width="100%" />
   </picture>
-  <p><sub>macOS 26+ · iOS 26+ · watchOS 配套源码 · Apache 2.0 开源协议</sub></p>
+  <p><sub>macOS 26+ · iOS 26+ · watchOS 配套源码 · 自定义 Apache 风格许可证</sub></p>
 </div>
 
 ## 获取 iTalk
@@ -225,7 +225,7 @@ npm start
 
 ## 参与贡献与开源协议
 
-欢迎提交问题反馈和参与代码贡献。反馈时请提供系统版本、复现步骤和公开版本信息，不要上传密钥或私人对话。项目采用 [Apache 2.0 开源协议](LICENSE)，第三方署名见 [NOTICE](NOTICE)。
+欢迎提交问题反馈和参与代码贡献。反馈时请提供系统版本、复现步骤和公开版本信息，不要上传密钥或私人对话。新发布的 iTalk 原创内容采用 [带 No Claude 排除条款的自定义 Apache 风格许可证](LICENSE)。该协议不是标准 Apache 2.0，也不是 OSI 认可的开源许可证。该条款针对 Anthropic 及其自动化系统保留相关权利；独立用户仍可在遵守条款的前提下使用自己选择的工具。此前已授予的 Apache 2.0 权利以及第三方许可证保持不变；参见 [NOTICE](NOTICE) 和 [原始 Apache 2.0 正文](LICENSE-APACHE-2.0.txt)。
 
 ## 星标趋势
 
