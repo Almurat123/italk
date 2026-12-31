@@ -8,7 +8,8 @@
     <a href="https://github.com/Almurat123/italk/releases/download/v0.7.0-beta.1/iTalk-Desktop-0.1.0-beta.1-arm64.dmg"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Mac%20%E7%89%88-007AFF?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="下载 Mac 版" /></a>
     <a href="#安装"><img src="https://img.shields.io/badge/iOS%20%E6%BA%90%E7%A0%81%E5%AE%89%E8%A3%85-24292F?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="iOS 源码安装" /></a>
   </p>
-  <p><a href="#功能">功能</a> · <a href="#安装">安装</a> · <a href="#连接自己的模型">模型与接口</a> · <a href="#配对你的-mac">远程智能体</a> · <a href="https://github.com/Almurat123/italk/releases/latest">发布版本</a></p>
+  <p><a href="#功能">功能</a> · <a href="#技术架构">技术架构</a> · <a href="#安装">安装</a> · <a href="#连接自己的模型">模型与接口</a> · <a href="#配对你的-mac">远程智能体</a> · <a href="https://github.com/Almurat123/italk/releases/latest">发布版本</a></p>
+  <img src="docs/product/visuals/voice-companion.svg" alt="iTalk 原创语音智能体概念插画" width="100%" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/product/images/platforms-dark.png" />
     <img src="docs/product/images/platforms-light.png" alt="iTalk 桌面端、iPhone 语音模式与原生交互式对话的真实截图" width="100%" />
@@ -28,26 +29,109 @@
 
 ## 功能
 
-- **语音与文字，共享同一段对话。** 点击动态语音球开始说话，随时切换文字输入，编辑语音转录、添加图片，或返回之前的对话。
-- **模型由你选择。** 通过 MLX 下载支持的本地模型，也可以配置自己的云端 AI 服务，不必绑定指定的模型或服务商。
-- **交互式对话。** 在聊天中展示支持的表单、控件、Markdown 和公式，配合权限控制下的工具，协助日历、提醒事项、文件等日常任务。
-- **原生 Mac 工作空间。** 独立桌面客户端支持本地模型管理、自定义服务商、语音、工作区工具及可搜索的历史对话。
-- **跨设备智能体。** 通过二维码与安全码配对 iPhone 和 Mac，使用支持的远程电脑交互功能，并遵守网络和系统权限限制。
-- **本地优先的隐私控制。** 自主选择哪些数据可以提供给云端服务、工具能访问什么，以及是否保留历史对话和记忆。
+iTalk 是一个原生 AI 客户端和智能体工作空间，而不是另一个固定的聊天机器人。它把模型选择、语音输入、上下文管理、交互界面与设备工具拆成独立能力：同一个对话可以在不同模型之间选择，也可以在用户授权后调用设备能力。重点是让人的意图和设备操作衔接起来，同时让用户知道数据去了哪里。
 
-### 功能界面
+### 01 · 从说话到完成任务
+
+语音球不是独立的对话模式。语音转录与文字输入共用会话，用户可以编辑识别内容，再继续输入、附加图像或查看历史。界面采用 SwiftUI 原生组件和 Liquid Glass 设计，以较低的交互成本切换输入方式和模型。
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="docs/product/images/local-models.jpg"><img src="docs/product/images/local-models.jpg" width="215" alt="本地模型下载列表" /></a><br /><strong>本地模型</strong><br /><sub>选择并下载支持的模型。</sub></td>
-    <td align="center" width="33%"><a href="docs/product/images/chat.jpg"><img src="docs/product/images/chat.jpg" width="215" alt="对话内的原生交互表单" /></a><br /><strong>交互式对话</strong><br /><sub>在同一段会话中完成操作。</sub></td>
-    <td align="center" width="33%"><a href="docs/product/images/privacy.jpg"><img src="docs/product/images/privacy.jpg" width="215" alt="隐私与数据控制" /></a><br /><strong>隐私控制</strong><br /><sub>自主决定数据保留与共享范围。</sub></td>
+    <td align="center" width="33%"><a href="docs/product/images/voice.jpg"><img src="docs/product/images/voice.jpg" width="230" alt="语音交互" /></a><br /><strong>语音交互</strong><br /><sub>动态语音球与语音状态。</sub></td>
+    <td align="center" width="33%"><a href="docs/product/images/composer.jpg"><img src="docs/product/images/composer.jpg" width="230" alt="文字输入" /></a><br /><strong>文字输入</strong><br /><sub>模型、输入与附件选项。</sub></td>
+    <td align="center" width="33%"><a href="docs/product/images/history.jpg"><img src="docs/product/images/history.jpg" width="230" alt="会话历史" /></a><br /><strong>会话历史</strong><br /><sub>返回之前的对话。</sub></td>
   </tr>
 </table>
 
-[语音与对话导览](docs/product/conversations.md) · [模型与接口导览](docs/product/models.md) · [隐私与权限导览](docs/product/privacy.md)
+<img src="docs/product/visuals/voice-pipeline-zh.svg" alt="语音输入、运行时与播放流程" width="100%" />
 
-<sub>以上均为运行中的真实应用截图：iPhone 模拟器演示及 Mac 公开预览版的空白工作区。部分开发预览与公开版本界面存在差异，不包含私人对话或密钥。</sub>
+语音输入使用 AVAudioEngine 与 SpeechAnalyzer；会话协调器负责音频生命周期、中断和每轮转录。播放由语音合成模块处理，根据所选能力使用本地或配置的服务。音频中断不会自动恢复麦克风采集；识别文本也不等同于已经授权执行的操作。
+
+### 02 · 模型自由与交互式界面
+
+用户可以根据性能、隐私和任务类型选择模型。不是每个模型都需要通过云端，也不是每一个模型都具备工具调用或图像输入能力。运行时依据模型声明的能力选择适用路径。
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="docs/product/images/local-models.jpg"><img src="docs/product/images/local-models.jpg" width="230" alt="本地模型库" /></a><br /><strong>本地模型库</strong><br /><sub>按设备能力选择并下载模型。</sub></td>
+    <td align="center" width="33%"><a href="docs/product/images/providers.jpg"><img src="docs/product/images/providers.jpg" width="230" alt="自定义接口" /></a><br /><strong>自定义接口</strong><br /><sub>自行配置服务地址和凭证。</sub></td>
+    <td align="center" width="33%"><a href="docs/product/images/chat.jpg"><img src="docs/product/images/chat.jpg" width="230" alt="交互式回答" /></a><br /><strong>交互式回答</strong><br /><sub>对话中直接展示结构化控件。</sub></td>
+  </tr>
+</table>
+
+支持的生成式界面不只是文字或 Markdown：模型可返回带状态的结构化界面，由应用呈现表单、滑块等控件，并把明确的用户操作交还给运行时。支持范围由当前渲染器和模型能力决定。
+
+### 03 · 原生桌面与设备协作
+
+<img src="docs/product/images/mac-desktop.png" alt="iTalk Mac 原生桌面端真实界面" width="100%" />
+
+Mac 端提供独立的对话、模型与语音工作空间，并可作为配对手机的远程智能体主机。远程执行在目标设备发生，而不是将整个电脑环境复制到手机端。文件、浏览器和电脑交互仍受主机策略与系统授权限制。
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="docs/product/images/privacy.jpg"><img src="docs/product/images/privacy.jpg" width="270" alt="隐私设置" /></a><br /><strong>隐私设置</strong><br /><sub>管理历史、记忆与共享。</sub></td>
+    <td align="center" width="50%"><a href="docs/product/images/permissions.jpg"><img src="docs/product/images/permissions.jpg" width="270" alt="工具权限" /></a><br /><strong>工具权限</strong><br /><sub>控制智能体可使用的设备能力。</sub></td>
+  </tr>
+</table>
+
+以上是实际应用截图：iPhone 模拟器演示及 Mac 公开预览版的空白工作区。部分开发预览界面与公开版本存在差异；不包含私人对话或凭证。技术流程图与品牌插画为原创说明素材，并非运行截图。
+
+## 技术架构
+
+<img src="docs/product/visuals/architecture-zh.svg" alt="iTalk 客户端、智能体、模型与设备能力架构" width="100%" />
+
+系统的核心是把交互层、推理层和执行层分离。界面负责输入与显示，智能体运行时负责上下文、模型调用和工具协调，工具在具备授权的目标环境中执行。这样模型提供商的切换不要求重写原生界面或全部设备能力。
+
+### 模型适配与上下文
+
+| 层级 | 实现与作用 |
+| :--- | :--- |
+| 客户端 | SwiftUI / 原生 Apple 框架处理会话、语音、模型选择与界面 |
+| 模型路由 | [Provider.swift](Packages/AgentRuntime/Sources/AgentRuntime/Provider.swift) 定义与模型服务无关的统一接口及能力 |
+| 端侧推理 | [LocalInference](Packages/LocalInference) 提供本地推理相关实现，另有 Apple Foundation Models 适配 |
+| 云端接口 | [CloudGatewayProvider.swift](Packages/AgentRuntime/Sources/AgentRuntime/CloudGatewayProvider.swift) 接入兼容网关 |
+| 上下文 | [ContextManager.swift](Packages/AgentRuntime/Sources/AgentRuntime/ContextManager.swift) 处理消息预算与上下文整理 |
+| 工具合约 | [Tools.swift](Packages/AgentRuntime/Sources/AgentRuntime/Tools.swift) 描述工具参数、能力及权限类别 |
+
+### 智能体如何执行任务
+
+<img src="docs/product/visuals/agent-loop-zh.svg" alt="智能体规划、权限确认、执行、记录与继续的循环" width="100%" />
+
+1. 从会话与任务目标构建模型上下文，并选择可用工具。
+2. 模型产生回复或请求工具；运行时验证参数、策略与权限，必要时等待用户确认。
+3. 工具执行结果作为新的上下文和可见事件返回，而不是直接视为任务成功。
+4. 运行时根据结果继续、检查或结束任务。
+
+[Runner.swift](Packages/AgentRuntime/Sources/AgentRuntime/Runner.swift) 组织运行流程；[ExecutionJournal.swift](Packages/AgentRuntime/Sources/AgentRuntime/ExecutionJournal.swift) 记录操作开始、完成、失败或结果未知等状态；[Store.swift](Packages/AgentRuntime/Sources/AgentRuntime/Store.swift) 提供运行记录存储。[Events.swift](Packages/AgentRuntime/Sources/AgentRuntime/Events.swift) 定义界面可消费的事件。
+
+远程任务的 [执行循环](remote/agent/src/agent/loop.mjs) 在模型步骤及工具结果后保存状态。恢复时只对缺失结果的只读操作进行重试，结果未知的写操作应标记中断并要求检查，避免重复执行。服务端 [v2 接口](server/src/v2/app.mjs) 包含按事件序号恢复的 SSE 流及幂等设计。这些机制不能保证所有网络或模型故障都可无损恢复，也不是无限运行承诺。
+
+### 配对设备与电脑交互
+
+<img src="docs/product/visuals/remote-agent-zh.svg" alt="设备配对、通信、授权与主机执行流程" width="100%" />
+
+配对使用二维码、Ed25519 身份指纹和签名握手，并核对双方的安全码。连接支持局域网 HTTPS、Iroh 及可选的中继隧道；客户端对配对证书进行固定校验。远程请求由主机执行并遵守主机政策，涉及系统权限时仍需使用者授权。公开版未配置托管中继；远程连通性取决于用户环境。
+
+相关实现：[配对](remote/agent/src/pairing.mjs) · [客户端](Packages/RemoteAgent/Sources/RemoteAgent/Client.swift) · [权限协调](remote/agent/src/permission-coordinator.mjs) · [Mac 电脑交互](apps/MacDesktop/Sources/DesktopCuaRuntime.swift)。
+
+### 生成式界面（GenUI）
+
+<img src="docs/product/visuals/genui-zh.svg" alt="从模型结构化输出到原生界面与用户操作" width="100%" />
+
+模型通过受支持的协议描述控件和初始状态，应用解析、规范化与验证后再交给原生渲染器。比如一个简单的滑块可以这样描述：
+
+```json
+{"id":"demo","state":{"amount":50},"root":{"type":"slider","label":"数值","bind":"amount","min":0,"max":100,"step":1}}
+```
+
+以上为说明性示例。控件交互可更新本地状态；触发模型或设备工具时仍需经过对应的动作与授权流程，不将模型输出当作设备指令直接运行。
+
+相关实现：[界面协议](Packages/AgentRuntime/Sources/AgentRuntime/GenUIWireProtocol.swift) · [解析与验证](Packages/AgentRuntime/Sources/AgentRuntime/GenUICore.swift) · [界面状态](Packages/AgentRuntime/Sources/AgentRuntime/GenUIProjection.swift) · [iOS 渲染](apps/iOS/GenerativeUI.swift) · [交互界面技能](remote/agent/skills/interactive-ui)。
+
+### Apple 原生能力
+
+[AppleSkills](Packages/AppleSkills) 包含日历、联系人、健康、闹钟、文件、媒体、地点及家庭等工具实现。系统授权与智能体操作授权是两层不同的限制。语音相关实现见 [LocalSpeechInput.swift](apps/iOS/LocalSpeechInput.swift)、[VoiceSessionCoordinator.swift](Packages/AssistantCore/Sources/AssistantCore/VoiceSessionCoordinator.swift) 与 [NeuralSpeech](Packages/NeuralSpeech)。
+
 
 ## 安装
 
