@@ -9,7 +9,6 @@
     <a href="#安装"><img src="https://img.shields.io/badge/iOS%20%E6%BA%90%E7%A0%81%E5%AE%89%E8%A3%85-24292F?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="iOS 源码安装" /></a>
   </p>
   <p><a href="#功能">功能</a> · <a href="#技术架构">技术架构</a> · <a href="#安装">安装</a> · <a href="#连接自己的模型">模型与接口</a> · <a href="#配对你的-mac">远程智能体</a> · <a href="https://github.com/Almurat123/italk/releases/latest">发布版本</a></p>
-  <img src="docs/product/visuals/voice-companion.svg" alt="iTalk 原创语音智能体概念插画" width="100%" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/product/images/platforms-dark.png" />
     <img src="docs/product/images/platforms-light.png" alt="iTalk 桌面端、iPhone 语音模式与原生交互式对话的真实截图" width="100%" />
@@ -43,7 +42,6 @@ iTalk 是一个原生 AI 客户端和智能体工作空间，而不是另一个�
   </tr>
 </table>
 
-<img src="docs/product/visuals/voice-pipeline-zh.svg" alt="语音输入、运行时与播放流程" width="100%" />
 
 语音输入使用 AVAudioEngine 与 SpeechAnalyzer；会话协调器负责音频生命周期、中断和每轮转录。播放由语音合成模块处理，根据所选能力使用本地或配置的服务。音频中断不会自动恢复麦克风采集；识别文本也不等同于已经授权执行的操作。
 
@@ -74,7 +72,7 @@ Mac 端提供独立的对话、模型与语音工作空间，并可作为配对�
   </tr>
 </table>
 
-以上是实际应用截图：iPhone 模拟器演示及 Mac 公开预览版的空白工作区。部分开发预览界面与公开版本存在差异；不包含私人对话或凭证。技术流程图与品牌插画为原创说明素材，并非运行截图。
+以上是实际应用截图：iPhone 模拟器演示及 Mac 公开预览版的空白工作区。部分开发预览界面与公开版本存在差异；不包含私人对话或凭证。技术流程图为原创说明素材，并非运行截图。
 
 ## 技术架构
 
