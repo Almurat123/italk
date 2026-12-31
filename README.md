@@ -13,7 +13,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="docs/product/images/platforms-dark.png" />
     <img src="docs/product/images/platforms-light.png" alt="Actual iTalk Desktop, native iPhone voice mode and interactive chat" width="100%" />
   </picture>
-  <p><sub>macOS 26+ · iOS 26+ · watchOS companion source · Apache 2.0</sub></p>
+  <p><sub>macOS 26+ · iOS 26+ · watchOS companion source · Custom Apache-style license</sub></p>
 </div>
 
 ## Get iTalk
@@ -225,7 +225,7 @@ Local workflows support on-device inference and speech. Cloud processing uses yo
 
 ## Contributing and license
 
-Issues and contributions are welcome. Please include your OS version, reproduction steps and public-build details without credentials or private conversations. Released under [Apache 2.0](LICENSE); see [NOTICE](NOTICE) for third-party attribution.
+Issues and contributions are welcome. Please include your OS version, reproduction steps and public-build details without credentials or private conversations. New original iTalk material is released under the [custom Apache-style license with a No Claude exclusion](LICENSE). This is not the standard Apache-2.0 license or an OSI-approved open source license. The exclusion reserves rights against Anthropic and its systems; independent users may use their chosen tools for their own purposes subject to the terms. Previous Apache-2.0 grants and third-party licenses remain unchanged; see [NOTICE](NOTICE) and the [original Apache-2.0 text](LICENSE-APACHE-2.0.txt).
 
 ## Star History
 
